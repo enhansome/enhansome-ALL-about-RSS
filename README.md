@@ -16,7 +16,7 @@ This is a list of [RSS](https://en.wikipedia.org/wiki/RSS) related stuff. Every 
 [![](https://img.shields.io/badge/dynamic/json?color=blue\&label=%40AboutRSS\&query=data.totalSubs\&suffix=%20subscribers\&url=https%3A%2F%2Fapi.spencerwoo.com%2Fsubstats%2F%3Fsource%3Dtelegram%26queryKey%3Daboutrss\&logo=telegram)](https://t.me/s/aboutrss) [![](https://img.shields.io/badge/%40AboutRSS-3k%2B%20followers-blue?style=flat\&logo=x)](https://twitter.com/aboutrss)[![Mastodon Follow](https://img.shields.io/mastodon/follow/112182603993100821?domain=https%3A%2F%2Fmastodon.social\&style=flat\&logo=mastodon\&color=blue)](https://mastodon.social/@AboutRSS)
 ![GitHub Repo stars](https://img.shields.io/github/stars/aboutrss/all-about-rss?logo=GitHub)
 
-Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999 | 🐛 103 | 📅 2026-09-02 and [@realSpencerWoo's archived Telegram Channel posts](https://t.me/s/realSpencerWoo/63). But note that 「ALL about RSS」 is not an *Awesome list*. Any service/tool that functions well and is maintained well can be listed here.
+Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 545,673 | 🐛 102 | 📅 2026-09-02 and [@realSpencerWoo's archived Telegram Channel posts](https://t.me/s/realSpencerWoo/63). But note that 「ALL about RSS」 is not an *Awesome list*. Any service/tool that functions well and is maintained well can be listed here.
 
 ***
 
@@ -270,7 +270,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 ### a WEBPAGE (in English) to explain what RSS is
 
-* [About Feeds](https://aboutfeeds.com) <sup>[790](https://t.me/s/aboutrss/790)</sup> [![Open-Source Software][oss icon]](https://github.com/genmon/aboutfeeds) ⭐ 271 | 🐛 26 | 🌐 XSLT | 📅 2025-07-01
+* [About Feeds](https://aboutfeeds.com) <sup>[790](https://t.me/s/aboutrss/790)</sup> [![Open-Source Software][oss icon]](https://github.com/genmon/aboutfeeds) ⭐ 272 | 🐛 26 | 🌐 XSLT | 📅 2025-07-01
 * [Wikipedia: RSS](https://en.wikipedia.org/wiki/RSS)
 * [An Intro to RSS Feeds](https://meganesulli.com/blog/how-rss-works) <sup>[964](https://t.me/s/aboutrss/964)</sup>
 * [You Need Feeds](https://www.youneedfeeds.com/)
@@ -338,32 +338,32 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 ### Apps
 
-* [NetNewsWire](https://ranchero.com/netnewswire/) <sup>[206](https://t.me/s/aboutrss/206), [208](https://t.me/s/aboutrss/208), [231](https://t.me/s/aboutrss/231), [306](https://t.me/s/aboutrss/306), [432-434](https://t.me/s/aboutrss/432), [459![Video][Video icon]](https://t.me/s/aboutrss/459), [567](https://t.me/s/aboutrss/567), [608](https://t.me/s/aboutrss/608), [753](https://t.me/s/aboutrss/753), [820](https://t.me/s/aboutrss/820), [951](https://t.me/s/aboutrss/951)</sup> [![][iPhone icon]](https://apps.apple.com/us/app/netnewswire-rss-reader/id1480640210)[![Mac][Mac icon]](https://github.com/Ranchero-Software/NetNewsWire/releases) ⭐ 10,588 | 🐛 617 | 🌐 Swift | 📅 2026-11-29[![Open-Source Software][oss icon]](https://github.com/Ranchero-Software/NetNewsWire) ⭐ 10,588 | 🐛 617 | 🌐 Swift | 📅 2026-11-29![Freeware][freeware icon]
+* [NetNewsWire](https://ranchero.com/netnewswire/) <sup>[206](https://t.me/s/aboutrss/206), [208](https://t.me/s/aboutrss/208), [231](https://t.me/s/aboutrss/231), [306](https://t.me/s/aboutrss/306), [432-434](https://t.me/s/aboutrss/432), [459![Video][Video icon]](https://t.me/s/aboutrss/459), [567](https://t.me/s/aboutrss/567), [608](https://t.me/s/aboutrss/608), [753](https://t.me/s/aboutrss/753), [820](https://t.me/s/aboutrss/820), [951](https://t.me/s/aboutrss/951)</sup> [![][iPhone icon]](https://apps.apple.com/us/app/netnewswire-rss-reader/id1480640210)[![Mac][Mac icon]](https://github.com/Ranchero-Software/NetNewsWire/releases) ⭐ 10,591 | 🐛 618 | 🌐 Swift | 📅 2026-11-29[![Open-Source Software][oss icon]](https://github.com/Ranchero-Software/NetNewsWire) ⭐ 10,591 | 🐛 618 | 🌐 Swift | 📅 2026-11-29![Freeware][freeware icon]
 * [Fluent Reader](https://hyliu.me/fluent-reader/) <sup>[676](https://t.me/s/aboutrss/676), [746](https://t.me/s/aboutrss/746)</sup> [![Mac][Mac icon]](https://github.com/yang991178/fluent-reader/releases) ⭐ 9,817 | 🐛 377 | 🌐 TypeScript | 📅 2026-10-29[![Windows][Windows icon]](https://www.microsoft.com/store/apps/9P71FC94LRH8)[![Open-Source Software][oss icon]](https://github.com/yang991178/fluent-reader/) ⭐ 9,817 | 🐛 377 | 🌐 TypeScript | 📅 2026-10-29
-  * [Fluent Reader Lite](https://github.com/yang991178/fluent-reader-lite) ⭐ 1,783 | 🐛 90 | 🌐 Dart | 📅 2026-11-03 <sup>[949](https://t.me/s/aboutrss/949)</sup> [![iOS][iPhone icon]](https://apps.apple.com/app/id1549611796)[![Android][Android icon]](https://play.google.com/store/apps/details?id=me.hyliu.fluent_reader_lite)[![Open-Source Software][oss icon]](https://github.com/yang991178/fluent-reader-lite) ⭐ 1,783 | 🐛 90 | 🌐 Dart | 📅 2026-11-03
+  * [Fluent Reader Lite](https://github.com/yang991178/fluent-reader-lite) ⭐ 1,785 | 🐛 90 | 🌐 Dart | 📅 2026-11-03 <sup>[949](https://t.me/s/aboutrss/949)</sup> [![iOS][iPhone icon]](https://apps.apple.com/app/id1549611796)[![Android][Android icon]](https://play.google.com/store/apps/details?id=me.hyliu.fluent_reader_lite)[![Open-Source Software][oss icon]](https://github.com/yang991178/fluent-reader-lite) ⭐ 1,785 | 🐛 90 | 🌐 Dart | 📅 2026-11-03
 * [Winds](https://getstream.io/winds/) <sup>[90](https://t.me/s/aboutrss/90)</sup> [![Online][Online icon]](https://winds.getstream.io/)![Windows][Windows icon]![Mac][Mac icon]![Linux][Linux icon][![Open-Source Software][oss icon]](https://github.com/getstream/winds/) ⚠️ Archived
-* [Read You](https://github.com/Ashinch/ReadYou/) ⭐ 7,733 | 🐛 497 | 🌐 Kotlin | 📅 2026-08-11 <sup>[1201](https://t.me/s/aboutrss/1201)</sup> [![Open-Source Software][oss icon]](https://github.com/Ashinch/ReadYou/) ⭐ 7,733 | 🐛 497 | 🌐 Kotlin | 📅 2026-08-11[![Android][Android icon]](https://t.me/ReadYouApp)![Freeware][freeware icon]
-* [NewsBlur](https://newsblur.com/) <sup>[204](https://t.me/s/aboutrss/204), [1061](https://t.me/s/aboutrss/1061)</sup> [![Online][Online icon]](https://newsblur.com/)[![][iPhone icon]](http://itunes.apple.com/us/app/newsblur/id463981119)[![Android][Android icon]](https://play.google.com/store/apps/details?id=com.newsblur)[![Open-Source Software][oss icon]](https://github.com/samuelclay/NewsBlur) ⭐ 7,706 | 🐛 138 | 🌐 HTML | 📅 2026-11-30
-* [Yarr](https://github.com/nkanaev/yarr) ⭐ 4,111 | 🐛 6 | 🌐 Go | 📅 2026-11-22 <sup>[822](https://t.me/s/aboutrss/822)</sup> ![Mac][Mac icon]![Windows][Windows icon]![Linux][Linux icon][![Open-Source Software][oss icon]](https://github.com/nkanaev/yarr) ⭐ 4,111 | 🐛 6 | 🌐 Go | 📅 2026-11-22![Freeware][freeware icon]
-* [Feedbin](https://feedbin.com/) <sup>[732](https://t.me/s/aboutrss/732)</sup> ![Online][Online icon][![][iPhone icon]](https://apps.apple.com/us/app/feedbin/id1444961766)[![Open-Source Software][oss icon]](https://github.com/feedbin/feedbin) ⭐ 3,787 | 🐛 185 | 🌐 Ruby | 📅 2026-11-28
+* [Read You](https://github.com/Ashinch/ReadYou/) ⭐ 7,734 | 🐛 497 | 🌐 Kotlin | 📅 2026-08-11 <sup>[1201](https://t.me/s/aboutrss/1201)</sup> [![Open-Source Software][oss icon]](https://github.com/Ashinch/ReadYou/) ⭐ 7,734 | 🐛 497 | 🌐 Kotlin | 📅 2026-08-11[![Android][Android icon]](https://t.me/ReadYouApp)![Freeware][freeware icon]
+* [NewsBlur](https://newsblur.com/) <sup>[204](https://t.me/s/aboutrss/204), [1061](https://t.me/s/aboutrss/1061)</sup> [![Online][Online icon]](https://newsblur.com/)[![][iPhone icon]](http://itunes.apple.com/us/app/newsblur/id463981119)[![Android][Android icon]](https://play.google.com/store/apps/details?id=com.newsblur)[![Open-Source Software][oss icon]](https://github.com/samuelclay/NewsBlur) ⭐ 7,707 | 🐛 133 | 🌐 HTML | 📅 2026-12-01
+* [Yarr](https://github.com/nkanaev/yarr) ⭐ 4,112 | 🐛 8 | 🌐 Go | 📅 2026-11-22 <sup>[822](https://t.me/s/aboutrss/822)</sup> ![Mac][Mac icon]![Windows][Windows icon]![Linux][Linux icon][![Open-Source Software][oss icon]](https://github.com/nkanaev/yarr) ⭐ 4,112 | 🐛 8 | 🌐 Go | 📅 2026-11-22![Freeware][freeware icon]
+* [Feedbin](https://feedbin.com/) <sup>[732](https://t.me/s/aboutrss/732)</sup> ![Online][Online icon][![][iPhone icon]](https://apps.apple.com/us/app/feedbin/id1444961766)[![Open-Source Software][oss icon]](https://github.com/feedbin/feedbin) ⭐ 3,789 | 🐛 185 | 🌐 Ruby | 📅 2026-12-01
   * [The Unreader](https://apps.apple.com/app/the-unreader-a-feedbin-client/id1496863148) <sup>[394](https://t.me/s/aboutrss/394), [1151](https://t.me/s/aboutrss/1151)</sup> : a Feedbin Client [![][iPhone icon]](https://apps.apple.com/us/app/the-unreader-a-feedbin-client/id1496863148)
-* [RSS Guard](https://github.com/martinrotter/rssguard) ⭐ 2,861 | 🐛 80 | 🌐 C++ | 📅 2026-11-29 <sup>[574](https://t.me/s/aboutrss/574)</sup> ![Windows][Windows icon]![Mac][Mac icon]![Linux][Linux icon][![Open-Source Software][oss icon]](https://github.com/martinrotter/rssguard) ⭐ 2,861 | 🐛 80 | 🌐 C++ | 📅 2026-11-29![Freeware][freeware icon]
+* [RSS Guard](https://github.com/martinrotter/rssguard) ⭐ 2,861 | 🐛 81 | 🌐 C++ | 📅 2026-12-01 <sup>[574](https://t.me/s/aboutrss/574)</sup> ![Windows][Windows icon]![Mac][Mac icon]![Linux][Linux icon][![Open-Source Software][oss icon]](https://github.com/martinrotter/rssguard) ⭐ 2,861 | 🐛 81 | 🌐 C++ | 📅 2026-12-01![Freeware][freeware icon]
 * [Raven Reader](https://ravenreader.app/) <sup>[503](https://t.me/s/aboutrss/503), [924](https://t.me/s/aboutrss/924)</sup> ![Windows][Windows icon]![Mac][Mac icon]![Linux][Linux icon][![Open-Source Software][oss icon]](https://github.com/hello-efficiency-inc/raven-reader) ⚠️ Archived
-* [Twine](https://github.com/msasikanth/twine) ⭐ 2,456 | 🐛 25 | 🌐 Kotlin | 📅 2026-11-29 <sup>[1381](https://t.me/s/aboutrss/1381)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=dev.sasikanth.rss.reader)[![iOS][iPhone icon]](https://apps.apple.com/app/twine-rss-reader/id6465694958)[![Open-Source Software][oss icon]](https://github.com/msasikanth/twine) ⭐ 2,456 | 🐛 25 | 🌐 Kotlin | 📅 2026-11-29
+* [Twine](https://github.com/msasikanth/twine) ⭐ 2,457 | 🐛 25 | 🌐 Kotlin | 📅 2026-12-01 <sup>[1381](https://t.me/s/aboutrss/1381)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=dev.sasikanth.rss.reader)[![iOS][iPhone icon]](https://apps.apple.com/app/twine-rss-reader/id6465694958)[![Open-Source Software][oss icon]](https://github.com/msasikanth/twine) ⭐ 2,457 | 🐛 25 | 🌐 Kotlin | 📅 2026-12-01
 * [Vienna](https://www.vienna-rss.com/) <sup>[1069](https://t.me/s/aboutrss/1069)</sup> [![Mac][Mac icon]](https://github.com/ViennaRSS/vienna-rss/releases/latest) ⭐ 1,982 | 🐛 57 | 🌐 Objective-C | 📅 2026-11-15[![Open-Source Software][oss icon]](https://github.com/ViennaRSS)
 * [Fraidycat](https://fraidyc.at/) <sup>[415](https://t.me/s/aboutrss/415)</sup> [![Chrome][Chrome icon]](https://chrome.google.com/webstore/detail/fraidycat/hecfkgekabkkhiidlinmifelhdooeool)[![Firefox][Firefox icon]](https://addons.mozilla.org/en-US/firefox/addon/fraidycat/)![Windows][Windows icon]![Mac][Mac icon]![Linux][Linux icon][![Open-Source Software][oss icon]](https://github.com/kickscondor/fraidycat) ⭐ 1,825 | 🐛 128 | 🌐 JavaScript | 📅 2024-02-07
 * [Lettura](https://github.com/zhanglun/lettura) ⭐ 1,808 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-11 <sup>[1262](https://t.me/s/aboutrss/1262)</sup> ![Mac][Mac icon][![Open-Source Software][oss icon]](https://github.com/zhanglun/lettura) ⭐ 1,808 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-11![Freeware][freeware icon]
-* [FeedFlow](https://www.feedflow.dev/) <sup>[1355](https://t.me/s/aboutrss/1355)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=com.prof18.feedflow)[![iOS][iPhone icon]](https://apps.apple.com/us/app/feedflow-rss-reader/id6447210518)[![Mac][Mac icon]](https://github.com/prof18/feed-flow/releases/) ⭐ 1,382 | 🐛 117 | 🌐 Kotlin | 📅 2026-11-29[![Open-Source Software][oss icon]](https://github.com/prof18/feed-flow/) ⭐ 1,382 | 🐛 117 | 🌐 Kotlin | 📅 2026-11-29![Freeware][freeware icon]
+* [FeedFlow](https://www.feedflow.dev/) <sup>[1355](https://t.me/s/aboutrss/1355)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=com.prof18.feedflow)[![iOS][iPhone icon]](https://apps.apple.com/us/app/feedflow-rss-reader/id6447210518)[![Mac][Mac icon]](https://github.com/prof18/feed-flow/releases/) ⭐ 1,398 | 🐛 121 | 🌐 Kotlin | 📅 2026-11-30[![Open-Source Software][oss icon]](https://github.com/prof18/feed-flow/) ⭐ 1,398 | 🐛 121 | 🌐 Kotlin | 📅 2026-11-30![Freeware][freeware icon]
 * [QuiteRSS](https://quiterss.org/) <sup>[340](https://t.me/s/aboutrss/340), [535](https://t.me/s/aboutrss/535)</sup> ![Windows][Windows icon]![Mac][Mac icon]![Linux][Linux icon][![Open-Source Software][oss icon]](https://github.com/QuiteRSS/quiterss) ⭐ 1,089 | 🐛 442 | 🌐 C++ | 📅 2022-09-07![Freeware][freeware icon]
 * [Flym](https://github.com/FredJul/Flym) ⚠️ Archived <sup>[981](https://t.me/s/aboutrss/981)</sup> [![Android][Android icon]](https://camo.githubusercontent.com/bdaf711a93d64d0bb5e5abfc346a8b84ea47f164/68747470733a2f2f706c61792e676f6f676c652e636f6d2f696e746c2f656e5f75732f6261646765732f696d616765732f67656e657269632f656e2d706c61792d62616467652e706e67)[![Open-Source Software][oss icon]](https://github.com/FredJul/Flym) ⚠️ Archived![Freeware][freeware icon]
 * [Liferea](https://lzone.de/liferea/) <sup>[340](https://t.me/s/aboutrss/340), [568](https://t.me/s/aboutrss/568)</sup> ![Linux][Linux icon][![Open-Source Software][oss icon]](https://github.com/lwindolf/liferea) ⭐ 930 | 🐛 58 | 🌐 C | 📅 2026-11-26![Freeware][freeware icon]
 * [FeedReader](https://jangernert.github.io/FeedReader/) <sup>[251](https://t.me/s/aboutrss/251), [340](https://t.me/s/aboutrss/340)</sup> ![Linux][Linux icon][![Open-Source Software][oss icon]](https://github.com/jangernert/FeedReader/) ⚠️ Archived![Freeware][freeware icon]
 * [Readrops](https://github.com/readrops/Readrops) ⭐ 585 | 🐛 129 | 🌐 Kotlin | 📅 2025-07-20 <sup>[690](https://t.me/s/aboutrss/690)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=com.readrops.app)[![Open-Source Software][oss icon]](https://github.com/readrops/Readrops) ⭐ 585 | 🐛 129 | 🌐 Kotlin | 📅 2025-07-20![Freeware][freeware icon]
-* [MeRead](https://github.com/gvenusleo/meread) ⭐ 431 | 🐛 20 | 🌐 Dart | 📅 2024-09-27 <sup>[1314](https://t.me/s/aboutrss/1314)</sup> [![Android][Android icon]](https://github.com/gvenusleo/MeRead/releases) ⭐ 431 | 🐛 20 | 🌐 Dart | 📅 2024-09-27[![Open-Source Software][oss icon]](https://github.com/gvenusleo/meread) ⭐ 431 | 🐛 20 | 🌐 Dart | 📅 2024-09-27![Freeware][freeware icon]
+* [MeRead](https://github.com/gvenusleo/meread) ⭐ 432 | 🐛 20 | 🌐 Dart | 📅 2024-09-27 <sup>[1314](https://t.me/s/aboutrss/1314)</sup> [![Android][Android icon]](https://github.com/gvenusleo/MeRead/releases) ⭐ 432 | 🐛 20 | 🌐 Dart | 📅 2024-09-27[![Open-Source Software][oss icon]](https://github.com/gvenusleo/meread) ⭐ 432 | 🐛 20 | 🌐 Dart | 📅 2024-09-27![Freeware][freeware icon]
 * [Sismics Reader](https://www.sismics.com/reader/#!/home) ![Windows][Windows icon]![Mac][Mac icon]![Linux][Linux icon][![Android][Android icon]](https://play.google.com/store/apps/details?id=com.sismics.reader)[![Open-Source Software][oss icon]](https://github.com/sismics/reader) ⭐ 409 | 🐛 30 | 🌐 Java | 📅 2023-12-17![Freeware][freeware icon]
-* [News](https://f-droid.org/packages/co.appreactor.news/) <sup>[1190](https://t.me/s/aboutrss/1190)</sup> [![Open-Source Software][oss icon]](https://github.com/bubelov/news) ⭐ 408 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-29[![Android][Android icon]](https://f-droid.org/packages/co.appreactor.news/)![Freeware][freeware icon]
+* [News](https://f-droid.org/packages/co.appreactor.news/) <sup>[1190](https://t.me/s/aboutrss/1190)</sup> [![Open-Source Software][oss icon]](https://github.com/bubelov/news) ⭐ 408 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-30[![Android][Android icon]](https://f-droid.org/packages/co.appreactor.news/)![Freeware][freeware icon]
 * [News+](http://noinnion.com/newsplus/) <sup>[161](https://t.me/s/aboutrss/161)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=com.noinnion.android.newsplus) [![Open-Source Software][oss icon]](https://github.com/noinnion/newsplus) ⭐ 363 | 🐛 43 | 🌐 Java | 📅 2019-03-15
-* [FeedMe](https://github.com/seazon/FeedMe/) ⭐ 356 | 🐛 61 | 📅 2026-11-28 <sup>[135](https://t.me/s/aboutrss/135), [136](https://t.me/s/aboutrss/136), [161](https://t.me/s/aboutrss/161), [331](https://t.me/s/aboutrss/331), [342](https://t.me/s/aboutrss/342)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=com.seazon.feedme)
+* [FeedMe](https://github.com/seazon/FeedMe/) ⭐ 357 | 🐛 63 | 📅 2026-11-28 <sup>[135](https://t.me/s/aboutrss/135), [136](https://t.me/s/aboutrss/136), [161](https://t.me/s/aboutrss/161), [331](https://t.me/s/aboutrss/331), [342](https://t.me/s/aboutrss/342)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=com.seazon.feedme)
 * [Dinosaur RSS](https://dinorss.org/) <sup>[927](https://t.me/s/aboutrss/927)</sup>![Mac][Mac icon]![Windows][Windows icon][![Open-Source Software][oss icon]](https://github.com/richshaw2015/dino-rss-electron) ⭐ 293 | 🐛 2 | 🌐 Svelte | 📅 2023-12-18![Freeware][freeware icon]
 * [Homura](https://github.com/Saul-Mirone/homura) ⚠️ Archived <sup>[866](https://t.me/s/aboutrss/866)</sup> ![Mac][Mac icon]![Windows][Windows icon]![Linux][Linux icon][![Open-Source Software][oss icon]](https://github.com/Saul-Mirone/homura) ⚠️ Archived![Freeware][freeware icon]
 * [Livemarks](https://github.com/nt1m/livemarks/) ⭐ 261 | 🐛 112 | 🌐 JavaScript | 📅 2026-11-28 <sup>[690](https://t.me/s/aboutrss/690)</sup> [![Firefox][Firefox icon]](https://addons.mozilla.org/firefox/addon/livemarks/)[![Open-Source Software][oss icon]](https://github.com/nt1m/livemarks/) ⭐ 261 | 🐛 112 | 🌐 JavaScript | 📅 2026-11-28
@@ -376,16 +376,16 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 * [RSS Bandit](http://rssbandit.org/) <sup>[336](https://t.me/s/aboutrss/336)</sup> [![Windows][Windows icon]](https://www.microsoft.com/store/apps/9PKZQ89JRBCW)[![Open-Source Software][oss icon]](https://github.com/RssBandit/RssBandit) ⭐ 106 | 🐛 214 | 🌐 C# | 📅 2022-12-08![Freeware][freeware icon]
 * [NiceFeed](https://github.com/joshuacerdenia/NiceFeed) ⭐ 91 | 🐛 29 | 🌐 Kotlin | 📅 2022-05-31 <sup>[843](https://t.me/s/aboutrss/843)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=com.joshuacerdenia.android.nicefeed\&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1)[![Open-Source Software][oss icon]](https://github.com/joshuacerdenia/NiceFeed) ⭐ 91 | 🐛 29 | 🌐 Kotlin | 📅 2022-05-31
 * [Aggregator](https://tughi.github.io/aggregator-android/) <sup>[604](https://t.me/s/aboutrss/604)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=com.tughi.aggregator.next)[![Open-Source Software][oss icon]](https://github.com/tughi/aggregator-android) ⭐ 72 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-16![Freeware][freeware icon]
+* [WebFeed](https://taoshu.in/webfeed/) <sup>[1213](https://t.me/s/aboutrss/1213)</sup> [![Chrome][Chrome icon]](https://chrome.google.com/webstore/detail/webfeed/phonnpdncnchhpobgkabgcjoapjcacop/)[![Firefox][Firefox icon]](https://addons.mozilla.org/zh-CN/firefox/addon/webfeed/)[![Open-Source Software][oss icon]](https://github.com/taoso/webfeed) ⭐ 54 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-03![Freeware][freeware icon]
 * [Kinss for Kindle](https://github.com/xizeyoupan/kinss) ⚠️ Archived <sup>[731](https://t.me/s/aboutrss/731)</sup> [![Open-Source Software][oss icon]](https://github.com/xizeyoupan/kinss) ⚠️ Archived![Freeware][freeware icon]
-* [WebFeed](https://taoshu.in/webfeed/) <sup>[1213](https://t.me/s/aboutrss/1213)</sup> [![Chrome][Chrome icon]](https://chrome.google.com/webstore/detail/webfeed/phonnpdncnchhpobgkabgcjoapjcacop/)[![Firefox][Firefox icon]](https://addons.mozilla.org/zh-CN/firefox/addon/webfeed/)[![Open-Source Software][oss icon]](https://github.com/taoso/webfeed) ⭐ 53 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-03![Freeware][freeware icon]
 * [Reams](https://reams.app/) <sup>[1194](https://t.me/s/aboutrss/1194)</sup> [![Open-Source Software][oss icon]](https://github.com/admbtlr/reams) ⭐ 42 | 🐛 15 | 🌐 JavaScript | 📅 2026-11-29[![iOS][iPhone icon]](https://apps.apple.com/app/reams/id1229027127)
 * [FeedPop](https://github.com/xs9627/feedpop) ⚠️ Archived <sup>[529](https://t.me/s/aboutrss/529)</sup> [![Chrome][Chrome icon]](https://chrome.google.com/webstore/detail/feedpop-simple-rss-feed-r/nleicnolldoamnpiekcpifpimpolkelo)[![Open-Source Software][oss icon]](https://github.com/xs9627/feedpop) ⚠️ Archived![Freeware][freeware icon]
 * [Brook](https://github.com/adamsanderson/brook) ⭐ 29 | 🐛 3 | 🌐 TypeScript | 📅 2026-05-30 <sup>[976](https://t.me/s/aboutrss/976)</sup> [![Firefox][Firefox icon]](https://addons.mozilla.org/en-US/firefox/addon/brook-feed-reader/)[![Open-Source Software][oss icon]](https://github.com/adamsanderson/brook) ⭐ 29 | 🐛 3 | 🌐 TypeScript | 📅 2026-05-30![Freeware][freeware icon]
 * [Newsfeeder](https://newsfeeder.esstudio.site/) <sup>[1017](https://t.me/s/aboutrss/1017)</sup> ![Online][Online icon][![Android][Android icon]](https://play.google.com/store/apps/details?id=com.EchoSierraStudio.Newsfeeder)[![Open-Source Software][oss icon]](https://github.com/sempostma/newsfeeder) ⚠️ Archived![Freeware][freeware icon]
 * [AnotherRSS](https://no-go.github.io/AnotherRSS/) <sup>[242](https://t.me/s/aboutrss/242)</sup> [![Android][Android icon]](https://f-droid.org/repository/browse/?fdid=de.digisocken.anotherrss)[![Open-Source Software][oss icon]](https://github.com/no-go/AnotherRSS) ⚠️ Archived![Freeware][freeware icon]
 * [CubeRSS Reader](https://www.cube-soft.jp/cuberssreader/) <sup>[700](https://t.me/s/aboutrss/700)</sup> [![Windows][Windows icon]](https://www.cube-soft.jp/cuberssreader/confirm.php)[![Open-Source Software][oss icon]](https://github.com/cube-soft/Cube.Net) ⭐ 22 | 🐛 0 | 🌐 C# | 📅 2026-03-15
+* [Drop Feeds](https://github.com/dauphine-dev/drop-feeds) ⭐ 21 | 🐛 7 | 🌐 JavaScript | 📅 2026-04-26 <sup>[701](https://t.me/s/aboutrss/701)</sup> [![Firefox][Firefox icon]](https://addons.mozilla.org/en-US/firefox/addon/drop-feeds/)[![Open-Source Software][oss icon]](https://github.com/dauphine-dev/drop-feeds) ⭐ 21 | 🐛 7 | 🌐 JavaScript | 📅 2026-04-26
 * [Feeds by Felfele](https://github.com/felfele/feeds) ⭐ 20 | 🐛 17 | 🌐 TypeScript | 📅 2025-07-12 <sup>[624](https://t.me/s/aboutrss/624)</sup> [![iOS][iPhone icon]](https://testflight.apple.com/join/icUTHYbo)[![Android][Android icon]](https://play.google.com/apps/testing/org.felfele.feeds)[![Open-Source Software][oss icon]](https://github.com/felfele/feeds) ⭐ 20 | 🐛 17 | 🌐 TypeScript | 📅 2025-07-12![Freeware][freeware icon]
-* [Drop Feeds](https://github.com/dauphine-dev/drop-feeds) ⭐ 20 | 🐛 7 | 🌐 JavaScript | 📅 2026-04-26 <sup>[701](https://t.me/s/aboutrss/701)</sup> [![Firefox][Firefox icon]](https://addons.mozilla.org/en-US/firefox/addon/drop-feeds/)[![Open-Source Software][oss icon]](https://github.com/dauphine-dev/drop-feeds) ⭐ 20 | 🐛 7 | 🌐 JavaScript | 📅 2026-04-26
 * [Slick RSS](https://github.com/hecktarzuli/slick-rss) ⚠️ Archived [![Chrome][Chrome icon]](https://chrome.google.com/webstore/detail/slick-rss/ealjoljnibpdkocmldliaoojpgdkcdob)
 * [SwipeNews](https://github.com/Tunous/SwipeNews-Issues) ⭐ 7 | 🐛 73 | 📅 2019-08-03 <sup>[161](https://t.me/s/aboutrss/161)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=me.thanel.swipenews)
 * [Reeder Classic](https://reederapp.com/classic/) <sup>[22](https://t.me/s/aboutrss/22), [68](https://t.me/s/aboutrss/68), [294](https://t.me/s/aboutrss/294), [333](https://t.me/s/aboutrss/333), [393](https://t.me/s/aboutrss/393), [587](https://t.me/s/aboutrss/587), [819](https://t.me/s/aboutrss/819), [844](https://t.me/s/aboutrss/844), [845](https://t.me/s/aboutrss/845), [846](https://t.me/s/aboutrss/846), [850](https://t.me/s/aboutrss/850), [890](https://t.me/s/aboutrss/890)</sup> [![iOS][iPhone icon]](https://apps.apple.com/app/id1529445840)[![Mac][Mac icon]](https://apps.apple.com/app/id1529448980)
@@ -515,12 +515,12 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 ### Hosted Readers
 
-* [Miniflux](https://miniflux.app/hosting.html) <sup>[369](https://t.me/s/aboutrss/369), [428](https://t.me/s/aboutrss/428), [740](https://t.me/s/aboutrss/740)</sup> [![Online][Online icon]](https://miniflux.app/hosting.html)[![Open-Source Software][oss icon]](https://github.com/miniflux/miniflux) ⭐ 9,990 | 🐛 293 | 🌐 Go | 📅 2026-11-29
+* [Miniflux](https://miniflux.app/hosting.html) <sup>[369](https://t.me/s/aboutrss/369), [428](https://t.me/s/aboutrss/428), [740](https://t.me/s/aboutrss/740)</sup> [![Online][Online icon]](https://miniflux.app/hosting.html)[![Open-Source Software][oss icon]](https://github.com/miniflux/miniflux) ⭐ 9,994 | 🐛 292 | 🌐 Go | 📅 2026-11-29
   * [Heroku-Miniflux](https://github.com/sayomelu/heroku-miniflux) <sup>[945](https://t.me/s/aboutrss/945)</sup> [![Open-Source Software][oss icon]](https://github.com/sayomelu/heroku-miniflux)
 * [Winds](https://getstream.io/winds/) <sup>[90](https://t.me/s/aboutrss/90)</sup> [![Online][Online icon]](https://winds.getstream.io/)![Windows][Windows icon]![Mac][Mac icon]![Linux][Linux icon][![Open-Source Software][oss icon]](https://github.com/getstream/winds/) ⚠️ Archived
-* [Feedbin](https://feedbin.com/) ![Online][Online icon][![][iPhone icon]](https://apps.apple.com/us/app/feedbin/id1444961766)[![Open-Source Software][oss icon]](https://github.com/feedbin/feedbin) ⭐ 3,787 | 🐛 185 | 🌐 Ruby | 📅 2026-11-28
-* [CommaFeed](https://www.commafeed.com/) <sup>[1332](https://t.me/s/aboutrss/1332), [1293](https://t.me/s/aboutrss/1293)</sup> ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/Athou/commafeed) ⭐ 3,656 | 🐛 49 | 🌐 Java | 📅 2026-11-29![Freeware][freeware icon]
-* [RSSANT 蚁阅](https://rss.anyant.com/) <sup>[326](https://t.me/s/aboutrss/326), [328](https://t.me/s/aboutrss/328), [498](https://t.me/s/aboutrss/498), [501](https://t.me/s/aboutrss/501), [849](https://t.me/s/aboutrss/849)</sup> ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/anyant/rssant) ⭐ 1,655 | 🐛 15 | 🌐 Python | 📅 2026-11-29![Freeware][freeware icon]
+* [Feedbin](https://feedbin.com/) ![Online][Online icon][![][iPhone icon]](https://apps.apple.com/us/app/feedbin/id1444961766)[![Open-Source Software][oss icon]](https://github.com/feedbin/feedbin) ⭐ 3,789 | 🐛 185 | 🌐 Ruby | 📅 2026-12-01
+* [CommaFeed](https://www.commafeed.com/) <sup>[1332](https://t.me/s/aboutrss/1332), [1293](https://t.me/s/aboutrss/1293)</sup> ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/Athou/commafeed) ⭐ 3,658 | 🐛 46 | 🌐 Java | 📅 2026-12-01![Freeware][freeware icon]
+* [RSSANT 蚁阅](https://rss.anyant.com/) <sup>[326](https://t.me/s/aboutrss/326), [328](https://t.me/s/aboutrss/328), [498](https://t.me/s/aboutrss/498), [501](https://t.me/s/aboutrss/501), [849](https://t.me/s/aboutrss/849)</sup> ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/anyant/rssant) ⭐ 1,655 | 🐛 16 | 🌐 Python | 📅 2026-12-01![Freeware][freeware icon]
 * [FeedHQ](https://feedhq.org/) ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/feedhq/feedhq) ⭐ 579 | 🐛 36 | 🌐 Python | 📅 2022-03-21
 * [Newspipe](https://www.newspipe.org/) <sup>[464](https://t.me/s/aboutrss/464)</sup> ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/cedricbonhomme/newspipe) ⭐ 501 | 🐛 3 | 🌐 Python | 📅 2026-11-25![Freeware][freeware icon]
 * [Feeds Fun](https://feeds.fun/) <sup>[1404](https://t.me/s/aboutrss/1404)</sup> ![Online][Online icon]![AI][AI icon][![Open-Source Software][oss icon]](https://github.com/Tiendil/feeds.fun) ⭐ 401 | 🐛 67 | 🌐 Python | 📅 2026-11-26
@@ -541,7 +541,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 * [Inoreader](https://www.inoreader.com/) <sup>[171](https://t.me/s/aboutrss/171), [172](https://t.me/s/aboutrss/172), [317](https://t.me/s/aboutrss/317), [319](https://t.me/s/aboutrss/319), [358](https://t.me/s/aboutrss/358), [489](https://t.me/s/aboutrss/489), [512](https://t.me/s/aboutrss/512), [598](https://t.me/s/aboutrss/598), [606](https://t.me/s/aboutrss/606), [798](https://t.me/s/aboutrss/798), [838](https://t.me/s/aboutrss/838), [907](https://t.me/s/aboutrss/907), [934](https://t.me/s/aboutrss/934)</sup> ![Online][Online icon][![][iPhone icon]](https://apps.apple.com/app/apple-store/id892355414?pt=32204000\&ct=inoreader_internal\&mt=8)[![Android][Android icon]](https://play.google.com/store/apps/details?id=com.innologica.inoreader)[![Windows][Windows icon]](https://www.microsoft.com/p/inoreader-rss-news-reader/9nblggh0hdfb)
   * [Irodr](https://irodr.netlify.app/) <sup>[902](https://t.me/s/aboutrss/902)</sup> ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/azu/irodr) ⭐ 143 | 🐛 18 | 🌐 TypeScript | 📅 2026-11-29![Freeware][freeware icon]
 * [Feedly](https://feedly.com) <sup>[322](https://t.me/s/aboutrss/332), [759](https://t.me/s/aboutrss/759)</sup> ![Online][Online icon][![][iPhone icon]](https://apps.apple.com/us/app/feedly-smart-news-reader/id396069556)[![Android][Android icon]](https://play.google.com/store/apps/details?id=com.devhd.feedly)![AI][AI icon]
-  * [Feedly Notifier](https://olsh.me/Feedly-Notifier/) <sup>[913](https://t.me/s/aboutrss/913)</sup> [![Chrome][Chrome icon]](https://chrome.google.com/webstore/detail/feedly-notifier/egikgfbhipinieabdmcpigejkaomgjgb)[![Firefox][Firefox icon]](https://addons.mozilla.org/en-US/firefox/addon/feedly-notifier/)[![Open-Source Software][oss icon]](https://github.com/olsh/Feedly-Notifier/) ⭐ 314 | 🐛 17 | 🌐 JavaScript | 📅 2026-11-23![Freeware][freeware icon]
+  * [Feedly Notifier](https://olsh.me/Feedly-Notifier/) <sup>[913](https://t.me/s/aboutrss/913)</sup> [![Chrome][Chrome icon]](https://chrome.google.com/webstore/detail/feedly-notifier/egikgfbhipinieabdmcpigejkaomgjgb)[![Firefox][Firefox icon]](https://addons.mozilla.org/en-US/firefox/addon/feedly-notifier/)[![Open-Source Software][oss icon]](https://github.com/olsh/Feedly-Notifier/) ⭐ 314 | 🐛 17 | 🌐 JavaScript | 📅 2026-11-30![Freeware][freeware icon]
 * [USEPANDA](https://usepanda.com/) <sup>[340](https://t.me/s/aboutrss/340)</sup> [![Online][Online icon]](https://usepanda.com/app/)[![Chrome][Chrome icon]](https://chrome.google.com/webstore/detail/panda-5-your-favorite-web/haafibkemckmbknhfkiiniobjpgkebko)[![][iPhone icon]](https://apps.apple.com/gb/app/panda-lite-browse-product/id934805959)
 * [The Old Reader](https://theoldreader.com/) <sup>[346](https://t.me/s/aboutrss/346)</sup> [![Online][Online icon]](https://theoldreader.com/users/sign_in)
   * [NewsScroll](https://arnoldvink.com/?p=projects) <sup>[625](https://t.me/s/aboutrss/625)</sup> [![Windows][Windows icon]](https://microsoft.com/store/apps/9PLL2093GX6G)[![Open-Source Software][oss icon]](https://github.com/dumbie/NewsScroll) ⚠️ Archived
@@ -615,10 +615,10 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 ### Self Hosted Readers
 
-* [FreshRSS](https://freshrss.org) <sup>[23](https://t.me/s/aboutrss/23), [304](https://t.me/s/aboutrss/304), [348](https://t.me/s/aboutrss/348), [435](https://t.me/s/aboutrss/435), [642](https://t.me/s/aboutrss/642), [955](https://t.me/s/aboutrss/955), [995](https://t.me/s/aboutrss/995), [1103](https://t.me/s/aboutrss/1103), [1266](https://t.me/s/aboutrss/1266)</sup> [![Open-Source Software][oss icon]](https://github.com/FreshRSS/FreshRSS) ⭐ 16,702 | 🐛 690 | 🌐 PHP | 📅 2026-11-29
-  * [FriRSS](https://github.com/Fripix/frirss) ⭐ 104 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29: a self-hostable modern web frontend for FreshRSS (via its Google Reader API), with offline reading as a PWA [![Open-Source Software][oss icon]](https://github.com/Fripix/frirss) ⭐ 104 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29
-* [Miniflux](https://miniflux.app/index.html) <sup>[369](https://t.me/s/aboutrss/369), [428](https://t.me/s/aboutrss/428), [831](https://t.me/s/aboutrss/831), [858](https://t.me/s/aboutrss/858), [982](https://t.me/s/aboutrss/982), [983](https://t.me/s/aboutrss/983)</sup> [![Online][Online icon]](https://miniflux.app/hosting.html)[![Open-Source Software][oss icon]](https://github.com/miniflux/miniflux) ⭐ 9,990 | 🐛 293 | 🌐 Go | 📅 2026-11-29
-  * [Nextflux](https://github.com/electh/nextflux) ⭐ 537 | 🐛 20 | 🌐 JavaScript | 📅 2026-10-16 <sup>[1497](https://t.me/s/aboutrss/1497)</sup> [![Open-Source Software][oss icon]](https://github.com/electh/nextflux) ⭐ 537 | 🐛 20 | 🌐 JavaScript | 📅 2026-10-16
+* [FreshRSS](https://freshrss.org) <sup>[23](https://t.me/s/aboutrss/23), [304](https://t.me/s/aboutrss/304), [348](https://t.me/s/aboutrss/348), [435](https://t.me/s/aboutrss/435), [642](https://t.me/s/aboutrss/642), [955](https://t.me/s/aboutrss/955), [995](https://t.me/s/aboutrss/995), [1103](https://t.me/s/aboutrss/1103), [1266](https://t.me/s/aboutrss/1266)</sup> [![Open-Source Software][oss icon]](https://github.com/FreshRSS/FreshRSS) ⭐ 16,714 | 🐛 691 | 🌐 PHP | 📅 2026-11-30
+  * [FriRSS](https://github.com/Fripix/frirss) ⭐ 104 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01: a self-hostable modern web frontend for FreshRSS (via its Google Reader API), with offline reading as a PWA [![Open-Source Software][oss icon]](https://github.com/Fripix/frirss) ⭐ 104 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01
+* [Miniflux](https://miniflux.app/index.html) <sup>[369](https://t.me/s/aboutrss/369), [428](https://t.me/s/aboutrss/428), [831](https://t.me/s/aboutrss/831), [858](https://t.me/s/aboutrss/858), [982](https://t.me/s/aboutrss/982), [983](https://t.me/s/aboutrss/983)</sup> [![Online][Online icon]](https://miniflux.app/hosting.html)[![Open-Source Software][oss icon]](https://github.com/miniflux/miniflux) ⭐ 9,994 | 🐛 292 | 🌐 Go | 📅 2026-11-29
+  * [Nextflux](https://github.com/electh/nextflux) ⭐ 538 | 🐛 20 | 🌐 JavaScript | 📅 2026-10-16 <sup>[1497](https://t.me/s/aboutrss/1497)</sup> [![Open-Source Software][oss icon]](https://github.com/electh/nextflux) ⭐ 538 | 🐛 20 | 🌐 JavaScript | 📅 2026-10-16
   * [Reactflux](https://github.com/electh/ReactFlux) ⭐ 530 | 🐛 9 | 🌐 JavaScript | 📅 2026-11-14 <sup>[1425](https://t.me/s/aboutrss/1425)</sup> [![Open-Source Software][oss icon]](https://github.com/electh/ReactFlux) ⭐ 530 | 🐛 9 | 🌐 JavaScript | 📅 2026-11-14
   * [Miniflutt](https://github.com/DocMarty84/miniflutt) ⭐ 147 | 🐛 16 | 🌐 Dart | 📅 2026-11-08 <sup>[1486](https://t.me/s/aboutrss/1486)</sup> [![Open-Source Software][oss icon]](https://github.com/DocMarty84/miniflutt) ⭐ 147 | 🐛 16 | 🌐 Dart | 📅 2026-11-08[![Android][Android icon]](https://play.google.com/store/apps/details?id=be.martinelli.miniflutt)
   * [Awesome Miniflux](https://github.com/hirusi/awesome-miniflux) ⭐ 83 | 🐛 3 | 📅 2024-12-08 <sup>[858](https://t.me/s/aboutrss/858)</sup> [![Open-Source Software][oss icon]](https://github.com/hirusi/awesome-miniflux) ⭐ 83 | 🐛 3 | 📅 2024-12-08
@@ -626,17 +626,17 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
   * [Miniflux Indexer](https://github.com/QuantumGhost/miniflux-indexer) ⭐ 13 | 🐛 0 | 🌐 Go | 📅 2021-04-20 <sup>[1022](https://t.me/s/aboutrss/1022)</sup> [![Open-Source Software][oss icon]](https://github.com/QuantumGhost/miniflux-indexer) ⭐ 13 | 🐛 0 | 🌐 Go | 📅 2021-04-20
   * [Reading for RSS](https://apps.apple.com/app/reading-for-rss/id1611939852) <sup>[1219](https://t.me/s/aboutrss/1219)</sup> [![][iPhone icon]](https://apps.apple.com/app/reading-for-rss/id1611939852)![Freeware][freeware icon]
   * [Inoreader to Miniflux/v2 GitHub Gist](https://gist.github.com/douo/3e37bc863c5af9cbf393fe8724be6bb4) <sup>[1323](https://t.me/s/aboutrss/1323)</sup>
-* [NewsBlur](https://newsblur.com/) <sup>[204](https://t.me/s/aboutrss/204)</sup> [![Online][Online icon]](https://newsblur.com/)[![][iPhone icon]](http://itunes.apple.com/us/app/newsblur/id463981119)[![Android][Android icon]](https://play.google.com/store/apps/details?id=com.newsblur)[![Open-Source Software][oss icon]](https://github.com/samuelclay/NewsBlur) ⭐ 7,706 | 🐛 138 | 🌐 HTML | 📅 2026-11-30
-* [Stringer](https://github.com/swanson/stringer) ⭐ 4,126 | 🐛 5 | 🌐 Ruby | 📅 2026-11-29 <sup>[388](https://t.me/s/aboutrss/388)</sup> [![Open-Source Software][oss icon]](https://github.com/swanson/stringer) ⭐ 4,126 | 🐛 5 | 🌐 Ruby | 📅 2026-11-29
-* [Feedbin](https://feedbin.com/) ![Online][Online icon][![][iPhone icon]](https://apps.apple.com/us/app/feedbin/id1444961766)[![Open-Source Software][oss icon]](https://github.com/feedbin/feedbin) ⭐ 3,787 | 🐛 185 | 🌐 Ruby | 📅 2026-11-28
-* [CommaFeed](https://www.commafeed.com/) ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/Athou/commafeed) ⭐ 3,656 | 🐛 49 | 🌐 Java | 📅 2026-11-29![Freeware][freeware icon]
+* [NewsBlur](https://newsblur.com/) <sup>[204](https://t.me/s/aboutrss/204)</sup> [![Online][Online icon]](https://newsblur.com/)[![][iPhone icon]](http://itunes.apple.com/us/app/newsblur/id463981119)[![Android][Android icon]](https://play.google.com/store/apps/details?id=com.newsblur)[![Open-Source Software][oss icon]](https://github.com/samuelclay/NewsBlur) ⭐ 7,707 | 🐛 133 | 🌐 HTML | 📅 2026-12-01
+* [Stringer](https://github.com/swanson/stringer) ⭐ 4,126 | 🐛 3 | 🌐 Ruby | 📅 2026-12-01 <sup>[388](https://t.me/s/aboutrss/388)</sup> [![Open-Source Software][oss icon]](https://github.com/swanson/stringer) ⭐ 4,126 | 🐛 3 | 🌐 Ruby | 📅 2026-12-01
+* [Feedbin](https://feedbin.com/) ![Online][Online icon][![][iPhone icon]](https://apps.apple.com/us/app/feedbin/id1444961766)[![Open-Source Software][oss icon]](https://github.com/feedbin/feedbin) ⭐ 3,789 | 🐛 185 | 🌐 Ruby | 📅 2026-12-01
+* [CommaFeed](https://www.commafeed.com/) ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/Athou/commafeed) ⭐ 3,658 | 🐛 46 | 🌐 Java | 📅 2026-12-01![Freeware][freeware icon]
 * [selfoss](https://selfoss.aditu.de/) <sup>[128](https://t.me/s/aboutrss/128), [266](https://t.me/s/aboutrss/266), [389](https://t.me/s/aboutrss/389)</sup> [![Open-Source Software][oss icon]](https://github.com/SSilence/selfoss) ⭐ 2,480 | 🐛 189 | 🌐 HTML | 📅 2026-11-28
-* [Fusion](https://github.com/0x2E/fusion) ⭐ 2,449 | 🐛 21 | 🌐 Go | 📅 2026-11-29 <sup>[1462](https://t.me/s/aboutrss/1462)</sup> [![Open-Source Software][oss icon]](https://github.com/0x2E/fusion) ⭐ 2,449 | 🐛 21 | 🌐 Go | 📅 2026-11-29
-* [Huntly](https://github.com/lcomplete/huntly) ⭐ 2,348 | 🐛 10 | 🌐 TypeScript | 📅 2026-05-30 <sup>[1306](https://t.me/s/aboutrss/1306)</sup> [![Open-Source Software][oss icon]](https://github.com/lcomplete/huntly) ⭐ 2,348 | 🐛 10 | 🌐 TypeScript | 📅 2026-05-30
-* [RSSANT 蚁阅](https://rss.anyant.com/) <sup>[326](https://t.me/s/aboutrss/326), [328](https://t.me/s/aboutrss/328), [498](https://t.me/s/aboutrss/498), [501](https://t.me/s/aboutrss/501), [849](https://t.me/s/aboutrss/849)</sup> ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/anyant/rssant) ⭐ 1,655 | 🐛 15 | 🌐 Python | 📅 2026-11-29![Freeware][freeware icon]
+* [Fusion](https://github.com/0x2E/fusion) ⭐ 2,450 | 🐛 21 | 🌐 Go | 📅 2026-11-29 <sup>[1462](https://t.me/s/aboutrss/1462)</sup> [![Open-Source Software][oss icon]](https://github.com/0x2E/fusion) ⭐ 2,450 | 🐛 21 | 🌐 Go | 📅 2026-11-29
+* [Huntly](https://github.com/lcomplete/huntly) ⭐ 2,347 | 🐛 10 | 🌐 TypeScript | 📅 2026-05-30 <sup>[1306](https://t.me/s/aboutrss/1306)</sup> [![Open-Source Software][oss icon]](https://github.com/lcomplete/huntly) ⭐ 2,347 | 🐛 10 | 🌐 TypeScript | 📅 2026-05-30
+* [RSSANT 蚁阅](https://rss.anyant.com/) <sup>[326](https://t.me/s/aboutrss/326), [328](https://t.me/s/aboutrss/328), [498](https://t.me/s/aboutrss/498), [501](https://t.me/s/aboutrss/501), [849](https://t.me/s/aboutrss/849)</sup> ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/anyant/rssant) ⭐ 1,655 | 🐛 16 | 🌐 Python | 📅 2026-12-01![Freeware][freeware icon]
 * [Matcha - Daily RSS Digest](https://github.com/piqoni/matcha) ⭐ 751 | 🐛 11 | 🌐 Go | 📅 2025-12-22 <sup>[1298](https://t.me/s/aboutrss/1298)</sup> [![Open-Source Software][oss icon]](https://github.com/piqoni/matcha) ⭐ 751 | 🐛 11 | 🌐 Go | 📅 2025-12-22![AI][AI icon]
-* [RSSMonster](https://github.com/pietheinstrengholt/rssmonster) ⭐ 580 | 🐛 30 | 🌐 JavaScript | 📅 2026-11-13 [![Open-Source Software][oss icon]](https://github.com/pietheinstrengholt/rssmonster) ⭐ 580 | 🐛 30 | 🌐 JavaScript | 📅 2026-11-13
-* [reader](https://github.com/lemon24/reader) ⭐ 563 | 🐛 33 | 🌐 Python | 📅 2026-11-27: a Python feed reader library and web app [![Open-Source Software][oss icon]](https://github.com/lemon24/reader) ⭐ 563 | 🐛 33 | 🌐 Python | 📅 2026-11-27
+* [RSSMonster](https://github.com/pietheinstrengholt/rssmonster) ⭐ 582 | 🐛 31 | 🌐 JavaScript | 📅 2026-12-01 [![Open-Source Software][oss icon]](https://github.com/pietheinstrengholt/rssmonster) ⭐ 582 | 🐛 31 | 🌐 JavaScript | 📅 2026-12-01
+* [reader](https://github.com/lemon24/reader) ⭐ 563 | 🐛 35 | 🌐 Python | 📅 2026-12-01: a Python feed reader library and web app [![Open-Source Software][oss icon]](https://github.com/lemon24/reader) ⭐ 563 | 🐛 35 | 🌐 Python | 📅 2026-12-01
 * [Newspipe](https://www.newspipe.org/) <sup>[464](https://t.me/s/aboutrss/464)</sup> ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/cedricbonhomme/newspipe) ⭐ 501 | 🐛 3 | 🌐 Python | 📅 2026-11-25![Freeware][freeware icon]
 * [Informate.club](https://infomate.club/) <sup>[1283](https://t.me/s/aboutrss/1283)</sup> [![Open-Source Software][oss icon]](https://github.com/vas3k/infomate.club) ⭐ 486 | 🐛 21 | 🌐 Python | 📅 2025-06-15
 * [srcrs/rss-reader](https://github.com/srcrs/rss-reader) ⭐ 436 | 🐛 11 | 🌐 Go | 📅 2024-06-15 <sup>[1464](https://t.me/s/aboutrss/1464)</sup> [![Open-Source Software][oss icon]](https://github.com/srcrs/rss-reader) ⭐ 436 | 🐛 11 | 🌐 Go | 📅 2024-06-15
@@ -657,13 +657,13 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 * [ProgRSSive](https://progrssive.now.sh/) <sup>[723](https://t.me/s/aboutrss/723)</sup> ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/fallaciousreasoning/progrssive) ⭐ 32 | 🐛 7 | 🌐 TypeScript | 📅 2024-10-14![Freeware][freeware icon]
 * [Readfine](https://readfine.app) [![Online][Online icon]](https://readfine.app)[![Open-Source Software][oss icon]](https://github.com/jakublibik/readfine) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-22![AI][AI icon]
 * [Social Reader](https://github.com/hyphacoop/reader.distributed.press) ⭐ 20 | 🐛 6 | 🌐 JavaScript | 📅 2024-12-05 [![Online][Online icon]](https://reader.distributed.press/) [![Open-Source Software][oss icon]](https://github.com/hyphacoop/reader.distributed.press) ⭐ 20 | 🐛 6 | 🌐 JavaScript | 📅 2024-12-05![Freeware][freeware icon]
-* [Simple Feed Reader](https://github.com/larspohlmann/simple-feed-reader) ⭐ 15 | 🐛 5 | 🌐 PHP | 📅 2026-11-30 : a self-hosted multi-user reader with full-text extraction, email digests and Bluesky/Mastodon timelines and lists as feeds, Docker Compose deploy [![Open-Source Software][oss icon]](https://github.com/larspohlmann/simple-feed-reader) ⭐ 15 | 🐛 5 | 🌐 PHP | 📅 2026-11-30
+* [Simple Feed Reader](https://github.com/larspohlmann/simple-feed-reader) ⭐ 15 | 🐛 8 | 🌐 PHP | 📅 2026-12-01 : a self-hosted multi-user reader with full-text extraction, email digests and Bluesky/Mastodon timelines and lists as feeds, Docker Compose deploy [![Open-Source Software][oss icon]](https://github.com/larspohlmann/simple-feed-reader) ⭐ 15 | 🐛 8 | 🌐 PHP | 📅 2026-12-01
 * [Dashboard](https://github.com/Rozhovetskyi/Dashboard) ⭐ 14 | 🐛 0 | 🌐 JavaScript | 📅 2026-06-22 - ![Open-Source Software][oss icon]![Freeware][freeware icon] lightweight, customizable, client-side RSS feeds dashboard.
 * [Grapevine](https://github.com/MichaelRBond/Grapevine-Rss-Aggregator/) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2021-10-30 <sup>[544](https://t.me/s/aboutrss/544)</sup> [![Open-Source Software][oss icon]](https://github.com/MichaelRBond/Grapevine-Rss-Aggregator/) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2021-10-30
 * [FeedThing](https://github.com/xurble/FeedThing) ⭐ 5 | 🐛 13 | 🌐 Python | 📅 2026-11-13 : a Django reader with a two-pane catch-up model and river-of-news folders, self-hosted on gunicorn [![Open-Source Software][oss icon]](https://github.com/xurble/FeedThing) ⭐ 5 | 🐛 13 | 🌐 Python | 📅 2026-11-13![Freeware][freeware icon]
 * [reader](https://dev.standardbeagle.com/reader/) : Google Reader clone with three-pane UI, OPML import, snooze, saved lists with public RSS, Mastodon/Bluesky/Reddit ingestors with optional LLM filtering; Electron desktop or hosted web service from one TypeScript codebase. ([Demo](https://dev.standardbeagle.com/reader/demo/)) [![Open-Source Software][oss icon]](https://github.com/standardbeagle/reader) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-13![AI][AI icon][![MCP][MCP icon]](https://github.com/standardbeagle/reader#readme) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-13
 * [Tiny Tiny RSS](https://tt-rss.org) <sup>[21](https://t.me/s/aboutrss/21), [37](https://t.me/s/aboutrss/37), [183](https://t.me/s/aboutrss/183), [184](https://t.me/s/aboutrss/184), [210](https://t.me/s/aboutrss/210), [211](https://t.me/s/aboutrss/211), [285](https://t.me/s/aboutrss/285), [309](https://t.me/s/aboutrss/309), [323](https://t.me/s/aboutrss/323), [371](https://t.me/s/aboutrss/371), [373](https://t.me/s/aboutrss/373), [405](https://t.me/s/aboutrss/405), [428](https://t.me/s/aboutrss/428), [444](https://t.me/s/aboutrss/444), [559](https://t.me/s/aboutrss/559), [610](https://t.me/s/aboutrss/610), [640](https://t.me/s/aboutrss/640), [800](https://t.me/s/aboutrss/800), [827](https://t.me/s/aboutrss/827), [831](https://t.me/s/aboutrss/831), [841](https://t.me/s/aboutrss/841), [853](https://t.me/s/aboutrss/853), [1040](https://t.me/s/aboutrss/1040),[1094](https://t.me/s/aboutrss/1094) </sup> [![Open-Source Software][oss icon]](https://git.tt-rss.org/fox/tt-rss)
-  * [Awesome TTRSS](http://ttrss.henry.wang/) <sup>[211](https://t.me/s/aboutrss/211), [285](https://t.me/s/aboutrss/285), [371](https://t.me/s/aboutrss/371)</sup> [![Open-Source Software][oss icon]](https://github.com/HenryQW/Awesome-TTRSS) ⭐ 2,581 | 🐛 1 | 🌐 PHP | 📅 2026-11-23
+  * [Awesome TTRSS](http://ttrss.henry.wang/) <sup>[211](https://t.me/s/aboutrss/211), [285](https://t.me/s/aboutrss/285), [371](https://t.me/s/aboutrss/371)</sup> [![Open-Source Software][oss icon]](https://github.com/HenryQW/Awesome-TTRSS) ⭐ 2,581 | 🐛 1 | 🌐 PHP | 📅 2026-11-30
   * [docker-ttrss](https://github.com/x86dev/docker-ttrss) ⚠️ Archived [![Open-Source Software][oss icon]](https://github.com/x86dev/docker-ttrss) ⚠️ Archived
   * [tiny Reader RSS](https://www.pluchon.com/en/tiny_reader_rss.php) [![iOS][iPhone icon]](https://itunes.apple.com/us/app/tiny-reader-rss/id689519762?mt=8)
 * [Feedval](http://feedval.com) <sup>[532](https://t.me/s/aboutrss/532)</sup> ![Freeware][freeware icon]
@@ -673,7 +673,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 ### RSS Reader in Email System
 
-* [Cypht](https://cypht.org/) <sup>[1226](https://t.me/s/aboutrss/1226)</sup> [![Open-Source Software][oss icon]](https://github.com/jasonmunro/cypht) ⭐ 1,831 | 🐛 137 | 🌐 PHP | 📅 2026-11-27
+* [Cypht](https://cypht.org/) <sup>[1226](https://t.me/s/aboutrss/1226)</sup> [![Open-Source Software][oss icon]](https://github.com/jasonmunro/cypht) ⭐ 1,834 | 🐛 137 | 🌐 PHP | 📅 2026-11-27
 * [Outlook](https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook) <sup>[540](https://t.me/s/aboutrss/540), [988](https://t.me/s/aboutrss/988)</sup> [![Windows][Windows icon]](https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook) ![Freeware][freeware icon]
 * [Mozilla Thunderbird](https://www.thunderbird.net/) [![Open-Source Software][oss icon]](https://hg.mozilla.org/comm-central/)![Freeware][freeware icon]
 * [Vivaldi Feed Reader](https://vivaldi.com/blog/vivaldi-mail-technical-preview/) <sup>[886](https://t.me/s/aboutrss/886), [1049](https://t.me/s/aboutrss/1049)</sup> ![Freeware][freeware icon]
@@ -681,18 +681,18 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 ### Terminal-based / programmable RSS readers
 
-* [Newsboat](https://newsboat.org/) <sup>[374](https://t.me/s/aboutrss/374)</sup> [![Open-Source Software][oss icon]](https://github.com/newsboat/newsboat) ⭐ 3,954 | 🐛 415 | 🌐 C++ | 📅 2026-11-28 ![Linux][Linux icon]![Mac][Mac icon]
+* [Newsboat](https://newsboat.org/) <sup>[374](https://t.me/s/aboutrss/374)</sup> [![Open-Source Software][oss icon]](https://github.com/newsboat/newsboat) ⭐ 3,957 | 🐛 416 | 🌐 C++ | 📅 2026-11-28 ![Linux][Linux icon]![Mac][Mac icon]
 * [Elfeed Emacs Web Feed Reader](https://github.com/skeeto/elfeed) ⭐ 1,813 | 🐛 3 | 🌐 Emacs Lisp | 📅 2026-11-14 <sup>[984](https://t.me/s/aboutrss/984)</sup> [![Open-Source Software][oss icon]](https://github.com/skeeto/elfeed) ⭐ 1,813 | 🐛 3 | 🌐 Emacs Lisp | 📅 2026-11-14
-* [eilmeldung](https://github.com/christo-auer/eilmeldung) ⭐ 1,070 | 🐛 4 | 🌐 Rust | 📅 2026-11-27 [![Open-Source Software][oss icon]](https://github.com/christo-auer/eilmeldung) ⭐ 1,070 | 🐛 4 | 🌐 Rust | 📅 2026-11-27 ![Linux][Linux icon]![Mac][Mac icon]
+* [eilmeldung](https://github.com/christo-auer/eilmeldung) ⭐ 1,070 | 🐛 2 | 🌐 Rust | 📅 2026-11-30 [![Open-Source Software][oss icon]](https://github.com/christo-auer/eilmeldung) ⭐ 1,070 | 🐛 2 | 🌐 Rust | 📅 2026-11-30 ![Linux][Linux icon]![Mac][Mac icon]
 * [newsbeuter](https://newsbeuter.org/) <sup>[340](https://t.me/s/aboutrss/340)</sup> ![Linux][Linux icon][![Open-Source Software][oss icon]](https://github.com/akrennmair/newsbeuter/tree/master) ⚠️ Archived![Freeware][freeware icon]
-* [reader](https://github.com/lemon24/reader) ⭐ 563 | 🐛 33 | 🌐 Python | 📅 2026-11-27: a Python feed reader library and web app [![Open-Source Software][oss icon]](https://github.com/lemon24/reader) ⭐ 563 | 🐛 33 | 🌐 Python | 📅 2026-11-27
+* [reader](https://github.com/lemon24/reader) ⭐ 563 | 🐛 35 | 🌐 Python | 📅 2026-12-01: a Python feed reader library and web app [![Open-Source Software][oss icon]](https://github.com/lemon24/reader) ⭐ 563 | 🐛 35 | 🌐 Python | 📅 2026-12-01
 * [GORSS - Go RSS Reader](https://github.com/Lallassu/gorss) ⭐ 464 | 🐛 4 | 🌐 Go | 📅 2026-01-21 <sup>[533](https://t.me/s/aboutrss/533)</sup> [![Open-Source Software][oss icon]](https://github.com/Lallassu/gorss) ⭐ 464 | 🐛 4 | 🌐 Go | 📅 2026-01-21
 * [Journalist](https://xn--gckvb8fzb.com/journalist-an-rss-aggregator/) <sup>[1015](https://t.me/s/aboutrss/1015)</sup> [![Open-Source Software][oss icon]](https://github.com/mrusme/journalist) ⚠️ Archived
 * [neix](https://github.com/tomschwarz/neix) ⚠️ Archived <sup>[788](https://t.me/s/aboutrss/788)</sup> [![Open-Source Software][oss icon]](https://github.com/tomschwarz/neix) ⚠️ Archived
 * [Cleed](https://github.com/radulucut/cleed) ⭐ 212 | 🐛 4 | 🌐 Go | 📅 2025-09-28 [![Open-Source Software][oss icon]](https://github.com/radulucut/cleed) ⭐ 212 | 🐛 4 | 🌐 Go | 📅 2025-09-28![Linux][Linux icon]![Windows][Windows icon]![Mac][Mac icon]
 * [feed.nvim - Neovim Web Feed Reader](https://github.com/neo451/feed.nvim) ⭐ 209 | 🐛 7 | 🌐 Lua | 📅 2026-10-06 [![Open-Source Software][oss icon]](https://github.com/neo451/feed.nvim) ⭐ 209 | 🐛 7 | 🌐 Lua | 📅 2026-10-06
-* [cast-text](https://github.com/piqoni/cast-text) ⭐ 163 | 🐛 6 | 🌐 Go | 📅 2024-09-25 [![Open-Source Software][oss icon]](https://github.com/piqoni/cast-text) ⭐ 163 | 🐛 6 | 🌐 Go | 📅 2024-09-25![Freeware][freeware icon]![Linux][Linux icon]![Mac][Mac icon]![Windows][Windows icon]: a zero-latency, easy-to-use, rss reader.
-* [Syndicationd](https://github.com/ymgyt/syndicationd) ⭐ 155 | 🐛 14 | 🌐 Rust | 📅 2026-11-29: a TUI feed viewer written in Rust <sup>[1461](https://t.me/s/aboutrss/1461)</sup> [![Open-Source Software][oss icon]](https://github.com/ymgyt/syndicationd) ⭐ 155 | 🐛 14 | 🌐 Rust | 📅 2026-11-29![Linux][Linux icon]![Windows][Windows icon]![Mac][Mac icon]
+* [cast-text](https://github.com/piqoni/cast-text) ⭐ 162 | 🐛 6 | 🌐 Go | 📅 2024-09-25 [![Open-Source Software][oss icon]](https://github.com/piqoni/cast-text) ⭐ 162 | 🐛 6 | 🌐 Go | 📅 2024-09-25![Freeware][freeware icon]![Linux][Linux icon]![Mac][Mac icon]![Windows][Windows icon]: a zero-latency, easy-to-use, rss reader.
+* [Syndicationd](https://github.com/ymgyt/syndicationd) ⭐ 155 | 🐛 14 | 🌐 Rust | 📅 2026-11-30: a TUI feed viewer written in Rust <sup>[1461](https://t.me/s/aboutrss/1461)</sup> [![Open-Source Software][oss icon]](https://github.com/ymgyt/syndicationd) ⭐ 155 | 🐛 14 | 🌐 Rust | 📅 2026-11-30![Linux][Linux icon]![Windows][Windows icon]![Mac][Mac icon]
 * [EAF RSS](https://github.com/emacs-eaf/eaf-rss-reader) ⭐ 23 | 🐛 6 | 🌐 Python | 📅 2024-12-11 <sup>[1124](https://t.me/s/aboutrss/1124)</sup> [![Open-Source Software][oss icon]](https://github.com/emacs-eaf/eaf-rss-reader) ⭐ 23 | 🐛 6 | 🌐 Python | 📅 2024-12-11
 * [feed2exec](https://feed2exec.readthedocs.io/en/stable/) <sup>[391](https://t.me/s/aboutrss/391)</sup> [![Open-Source Software][oss icon]](https://gitlab.com/anarcat/feed2exec)
 * Emacs Gnus <sup>[418](https://t.me/s/aboutrss/418)</sup>
@@ -701,11 +701,11 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 > Note that [GitHub might disable action trigger if no activity in the repo for 60 days](https://docs.github.com/cn/actions/managing-workflow-runs/disabling-and-enabling-a-workflow). <sup>[1016](https://t.me/aboutrss/1016?comment=7171)</sup>
 
-* [GARSS](https://github.com/zhaoolee/garss) ⭐ 1,442 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-29 <sup>[973](https://t.me/s/aboutrss/973)</sup> [![Open-Source Software][oss icon]](https://github.com/zhaoolee/garss) ⭐ 1,442 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-29![Freeware][freeware icon]
+* [GARSS](https://github.com/zhaoolee/garss) ⭐ 1,442 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-30 <sup>[973](https://t.me/s/aboutrss/973)</sup> [![Open-Source Software][oss icon]](https://github.com/zhaoolee/garss) ⭐ 1,442 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-30![Freeware][freeware icon]
 * [osmos::feed](https://github.com/osmoscraft/osmosfeed) ⭐ 991 | 🐛 2 | 🌐 TypeScript | 📅 2023-10-11 <sup>[1012](https://t.me/s/aboutrss/1012)</sup>: a web-based RSS reader running entirely on GitHub [![Open-Source Software][oss icon]](https://github.com/osmoscraft/osmosfeed) ⭐ 991 | 🐛 2 | 🌐 TypeScript | 📅 2023-10-11![Freeware][freeware icon]
 * [Bubo reader](https://github.com/georgemandis/bubo-rss) ⭐ 236 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-28: a hyper-minimalist RSS and JSON feed reader you can deploy on Netlify or Glitch [![Open-Source Software][oss icon]](https://github.com/georgemandis/bubo-rss) ⭐ 236 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-28![Freeware][freeware icon]\([Deploy on Github](https://github.com/kevinfiol/reader) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-26-personal fork)
 * [RSSeveryday](https://github.com/GuangzheJiang/rss_everyday) ⭐ 199 | 🐛 0 | 🌐 Go | 📅 2023-04-26 <sup>[1016](https://t.me/s/aboutrss/1016)</sup> [![Open-Source Software][oss icon]](https://github.com/GuangzheJiang/rss_everyday) ⭐ 199 | 🐛 0 | 🌐 Go | 📅 2023-04-26![Freeware][freeware icon]
-* [rssTea](https://github.com/avadhesh18/rssTea) ⭐ 84 | 🐛 4 | 🌐 HTML | 📅 2026-11-29: a RSS reader and Podcast player Progressive Web App running on GitHub Actions <sup>[1375](https://t.me/s/aboutrss/1375)</sup> [![Open-Source Software][oss icon]](https://github.com/avadhesh18/rssTea) ⭐ 84 | 🐛 4 | 🌐 HTML | 📅 2026-11-29![Freeware][freeware icon]
+* [rssTea](https://github.com/avadhesh18/rssTea) ⭐ 84 | 🐛 4 | 🌐 HTML | 📅 2026-11-30: a RSS reader and Podcast player Progressive Web App running on GitHub Actions <sup>[1375](https://t.me/s/aboutrss/1375)</sup> [![Open-Source Software][oss icon]](https://github.com/avadhesh18/rssTea) ⭐ 84 | 🐛 4 | 🌐 HTML | 📅 2026-11-30![Freeware][freeware icon]
 
 ### RSS services powered by utilizing Notion
 
@@ -732,8 +732,8 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 ### Other Apps
 
-* [Legado](https://gedoor.github.io/) <sup>[1319](https://t.me/s/aboutrss/1319)</sup>: A Book Reader [![Open-Source Software][oss icon]](https://github.com/gedoor/legado) ⭐ 47,322 | 🐛 18 | 🌐 Kotlin | 📅 2026-05-27![Freeware][freeware icon]
-* [PlainApp](https://github.com/ismartcoding/plain-app) ⭐ 7,316 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-30: with an RSS reader function built in <sup>[1338](https://t.me/s/aboutrss/1338)</sup> [![Open-Source Software][oss icon]](https://github.com/ismartcoding/plain-app) ⭐ 7,316 | 🐛 72 | 🌐 Kotlin | 📅 2026-11-30
+* [Legado](https://gedoor.github.io/) <sup>[1319](https://t.me/s/aboutrss/1319)</sup>: A Book Reader [![Open-Source Software][oss icon]](https://github.com/gedoor/legado) ⭐ 47,325 | 🐛 18 | 🌐 Kotlin | 📅 2026-05-27![Freeware][freeware icon]
+* [PlainApp](https://github.com/ismartcoding/plain-app) ⭐ 7,320 | 🐛 73 | 🌐 Kotlin | 📅 2026-12-01: with an RSS reader function built in <sup>[1338](https://t.me/s/aboutrss/1338)</sup> [![Open-Source Software][oss icon]](https://github.com/ismartcoding/plain-app) ⭐ 7,320 | 🐛 73 | 🌐 Kotlin | 📅 2026-12-01
 * [sensor.feedparser](https://github.com/custom-components/feedparser) ⭐ 185 | 🐛 0 | 🌐 Python | 📅 2026-11-20 <sup>[212](https://t.me/s/aboutrss/212)</sup> : RSS feed custom component for Home Assistant. [![Open-Source Software][oss icon]](https://github.com/custom-components/feedparser) ⭐ 185 | 🐛 0 | 🌐 Python | 📅 2026-11-20
 * [VSCode-RSS](https://github.com/luyuhuang/vscode-rss) ⭐ 167 | 🐛 20 | 🌐 TypeScript | 📅 2024-08-30 <sup>[572](https://t.me/s/aboutrss/572), [618](https://t.me/s/aboutrss/618)</sup> : An RSS reader embedded in Visual Studio Code [![Open-Source Software][oss icon]](https://github.com/luyuhuang/vscode-rss) ⭐ 167 | 🐛 20 | 🌐 TypeScript | 📅 2024-08-30
 * [Mastofeeder](https://mastofeeder.com/) <sup>[1327](https://t.me/s/aboutrss/1327)</sup>: Using Mastodon as a RSS Reader [![Open-Source Software][oss icon]](https://github.com/jehna/mastofeeder) ⚠️ Archived
@@ -789,7 +789,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 * [The RSS endpoint Gist](https://gist.github.com/thefranke/63853a6f8c499dc97bc17838f6cedcc2#readersaggregators) <sup>[1011](https://t.me/s/aboutrss/1011)</sup>
 * [The Top 125 RSS Open Source Projects](https://awesomeopensource.com/projects/rss)
-* [Feed Readers @ Awesome-Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted#feed-readers) ⭐ 341,740 | 🐛 0 | 📅 2026-11-28
+* [Feed Readers @ Awesome-Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted#feed-readers) ⭐ 342,139 | 🐛 0 | 📅 2026-11-28
 * [RSS 工具大全 by 幻璧](https://blog.wizos.me/20180412-134.html)
 * [RSS 项目: a WorkFlowy list](https://workflowy.com/#/6e20a3531287)
 * [RSS指南](https://efficiencyfollow.notion.site/RSS-01f580f05df2412993c5ad0f68f0a95d) <sup>[1224](https://t.me/s/aboutrss/1224)</sup>
@@ -883,7 +883,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 ### Miniflux
 
-* [Nextflux](https://github.com/electh/nextflux) ⭐ 537 | 🐛 20 | 🌐 JavaScript | 📅 2026-10-16 <sup>[1497](https://t.me/s/aboutrss/1497)</sup> [![Open-Source Software][oss icon]](https://github.com/electh/nextflux) ⭐ 537 | 🐛 20 | 🌐 JavaScript | 📅 2026-10-16
+* [Nextflux](https://github.com/electh/nextflux) ⭐ 538 | 🐛 20 | 🌐 JavaScript | 📅 2026-10-16 <sup>[1497](https://t.me/s/aboutrss/1497)</sup> [![Open-Source Software][oss icon]](https://github.com/electh/nextflux) ⭐ 538 | 🐛 20 | 🌐 JavaScript | 📅 2026-10-16
 * [Reactflux](https://github.com/electh/ReactFlux) ⭐ 530 | 🐛 9 | 🌐 JavaScript | 📅 2026-11-14 <sup>[1425](https://t.me/s/aboutrss/1425)</sup> [![Open-Source Software][oss icon]](https://github.com/electh/ReactFlux) ⭐ 530 | 🐛 9 | 🌐 JavaScript | 📅 2026-11-14
 * [miniflux-theme-reeder](https://github.com/rootknight/Miniflux-Theme-Reeder) ⭐ 155 | 🐛 0 | 🌐 CSS | 📅 2025-11-03 [![Open-Source Software][oss icon]](https://github.com/rootknight/Miniflux-Theme-Reeder) ⭐ 155 | 🐛 0 | 🌐 CSS | 📅 2025-11-03
 * [Reeder like theme](https://github.com/rootknight/Miniflux-Theme-Reeder) ⭐ 155 | 🐛 0 | 🌐 CSS | 📅 2025-11-03 <sup>[1433](https://t.me/s/aboutrss/1433)</sup> [![Open-Source Software][oss icon]](https://github.com/rootknight/Miniflux-Theme-Reeder) ⭐ 155 | 🐛 0 | 🌐 CSS | 📅 2025-11-03
@@ -918,7 +918,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 #### Telegram RSS bots
 
-* [RSS to Telegram Bot](https://t.me/RSStT_Bot) <sup>[786](https://t.me/s/aboutrss/786), [1102](https://t.me/s/aboutrss/1102)</sup> [![Open-Source Software][oss icon]](https://github.com/Rongronggg9/RSS-to-Telegram-Bot) ⭐ 2,184 | 🐛 57 | 🌐 Python | 📅 2026-11-24
+* [RSS to Telegram Bot](https://t.me/RSStT_Bot) <sup>[786](https://t.me/s/aboutrss/786), [1102](https://t.me/s/aboutrss/1102)</sup> [![Open-Source Software][oss icon]](https://github.com/Rongronggg9/RSS-to-Telegram-Bot) ⭐ 2,185 | 🐛 58 | 🌐 Python | 📅 2026-12-01
 * [~~flowerss~~](https://t.me/rssflowbot) <sup>[17](https://t.me/s/aboutrss/17), [117](https://t.me/s/aboutrss/117), [322](https://t.me/s/aboutrss/322), [914](https://t.me/s/aboutrss/914)</sup> [![Open-Source Software][oss icon]](https://github.com/indes/flowerss-bot) ⚠️ Archived
   * [@rssthu\_bot](https://t.me/rssthu_bot)
   * [@Finger\_RSS\_bot](https://t.me/Finger_RSS_bot)
@@ -930,7 +930,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
   * [@withdewhua\_rss\_bot](https://t.me/withdewhua_rss_bot) <sup>[985](https://t.me/aboutrss/985?comment=6819)</sup>
   * [@feiyuyurss\_bot](https://t.me/feiyuyurss_bot) <sup>[985](https://t.me/aboutrss/985?comment=6819)</sup>
   * [@Ekkrss\_bot](https://t.me/Ekkrss_bot) <sup>[985](https://t.me/aboutrss/985?comment=6819)</sup>
-* [RustRssBot](https://t.me/RustRssBot) <sup>[89](https://t.me/s/aboutrss/89), [158](https://t.me/s/aboutrss/158), [407](https://t.me/s/aboutrss/407)</sup> [![Open-Source Software][oss icon]](https://github.com/iovxw/rssbot) ⭐ 1,700 | 🐛 18 | 🌐 Rust | 📅 2026-08-17
+* [RustRssBot](https://t.me/RustRssBot) <sup>[89](https://t.me/s/aboutrss/89), [158](https://t.me/s/aboutrss/158), [407](https://t.me/s/aboutrss/407)</sup> [![Open-Source Software][oss icon]](https://github.com/iovxw/rssbot) ⭐ 1,701 | 🐛 18 | 🌐 Rust | 📅 2026-08-17
   * [DragaNewsBot](https://t.me/DragaNewsBot)
 * [NodeRSSbot](https://rssbot.vercel.app/) <sup>[5](https://t.me/s/aboutrss/5), [118](https://t.me/s/aboutrss/118), [262](https://t.me/s/aboutrss/262), [280](https://t.me/s/aboutrss/280),  [547](https://t.me/s/aboutrss/547)</sup> [![Open-Source Software][oss icon]](https://github.com/fengkx/NodeRSSBot) ⭐ 405 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-27
 * [RobotRSS](https://t.me/PyRSS2Bot) <sup>[1009](https://t.me/aboutrss/1009?comment=7227)</sup> [![Open-Source Software][oss icon]](https://github.com/BoKKeR/RSS-to-Telegram-Bot) ⭐ 277 | 🐛 1 | 🌐 TypeScript | 📅 2024-06-17
@@ -1001,9 +1001,9 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 ## 🔱 Workflow Automation
 
-* [n8n.io](https://n8n.io/) <sup>[901](https://t.me/s/aboutrss/901)</sup> [![Open-Source Software][oss icon]](https://github.com/n8n-io/n8n) ⭐ 212,490 | 🐛 1,317 | 🌐 TypeScript | 📅 2026-11-30
-* [Huginn](https://github.com/huginn/huginn) ⭐ 50,669 | 🐛 688 | 🌐 Ruby | 📅 2026-11-29 <sup>[264](https://t.me/s/aboutrss/264), [272](https://t.me/s/aboutrss/272)</sup> [![Open-Source Software][oss icon]](https://github.com/huginn/huginn) ⭐ 50,669 | 🐛 688 | 🌐 Ruby | 📅 2026-11-29
-* [RSS for Hackers @ Pipedream](https://rss.pipedream.com/) <sup>[534](https://t.me/s/aboutrss/534)</sup> [![Open-Source Software][oss icon]](https://github.com/PipedreamHQ/pipedream) ⭐ 11,803 | 🐛 4,819 | 🌐 JavaScript | 📅 2026-11-29![Freeware][freeware icon]
+* [n8n.io](https://n8n.io/) <sup>[901](https://t.me/s/aboutrss/901)</sup> [![Open-Source Software][oss icon]](https://github.com/n8n-io/n8n) ⭐ 212,688 | 🐛 1,357 | 🌐 TypeScript | 📅 2026-12-01
+* [Huginn](https://github.com/huginn/huginn) ⭐ 50,681 | 🐛 689 | 🌐 Ruby | 📅 2026-11-30 <sup>[264](https://t.me/s/aboutrss/264), [272](https://t.me/s/aboutrss/272)</sup> [![Open-Source Software][oss icon]](https://github.com/huginn/huginn) ⭐ 50,681 | 🐛 689 | 🌐 Ruby | 📅 2026-11-30
+* [RSS for Hackers @ Pipedream](https://rss.pipedream.com/) <sup>[534](https://t.me/s/aboutrss/534)</sup> [![Open-Source Software][oss icon]](https://github.com/PipedreamHQ/pipedream) ⭐ 11,803 | 🐛 4,836 | 🌐 JavaScript | 📅 2026-12-01![Freeware][freeware icon]
 * [Actionsflow](https://actionsflow.github.io/) <sup>[956](https://t.me/s/aboutrss/956)</sup> [![Open-Source Software][oss icon]](https://github.com/actionsflow/actionsflow) ⭐ 3,374 | 🐛 11 | 🌐 TypeScript | 📅 2025-10-21
 * [feedpushr](https://github.com/ncarlier/feedpushr) ⭐ 387 | 🐛 32 | 🌐 Go | 📅 2026-02-04 <sup>[692](https://t.me/s/aboutrss/692)</sup> [![Open-Source Software][oss icon]](https://github.com/ncarlier/feedpushr) ⭐ 387 | 🐛 32 | 🌐 Go | 📅 2026-02-04
 * [Platypush](https://platypush.readthedocs.io/en/latest/) <sup>[315](https://t.me/s/aboutrss/315)</sup> [![Open-Source Software][oss icon]](https://github.com/BlackLight/platypush) ⭐ 317 | 🐛 13 | 🌐 Python | 📅 2026-11-29
@@ -1021,7 +1021,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 * [Fraidycat](https://fraidyc.at/) <sup>[415](https://t.me/s/aboutrss/415)</sup> [![Chrome][Chrome icon]](https://chrome.google.com/webstore/detail/fraidycat/hecfkgekabkkhiidlinmifelhdooeool)[![Firefox][Firefox icon]](https://addons.mozilla.org/en-US/firefox/addon/fraidycat/)![Windows][Windows icon]![Mac][Mac icon]![Linux][Linux icon][![Open-Source Software][oss icon]](https://github.com/kickscondor/fraidycat) ⭐ 1,825 | 🐛 128 | 🌐 JavaScript | 📅 2024-02-07
 * [InBrief](https://github.com/frankzch/ai-news-brief) ⭐ 27 | 🐛 0 | 🌐 Python | 📅 2026-10-12 [![Open-Source Software][oss icon]](https://github.com/frankzch/ai-news-brief) ⭐ 27 | 🐛 0 | 🌐 Python | 📅 2026-10-12![AI][AI icon]
-* [Trace](https://www.yourtrace.online/): tech and AI news from 100+ sources (RSS/Atom feeds, Hacker News, Reddit, Product Hunt), merged into one story per event with every source linked; a web page, a daily email and public daily briefs, self-hostable with Docker Compose [![Online][Online icon]](https://www.yourtrace.online/)[![Chrome][Chrome icon]](https://chromewebstore.google.com/detail/trace-ai-tech-news-in-eve/cblkklekbejbbpcaihfogdmaoofmikbk)[![Open-Source Software][oss icon]](https://github.com/TarunTomar122/trace) ⭐ 12 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28![Freeware][freeware icon]![AI][AI icon][![MCP][MCP icon]](https://www.yourtrace.online/agents)
+* [Trace](https://www.yourtrace.online/): tech and AI news from 100+ sources (RSS/Atom feeds, Hacker News, Reddit, Product Hunt), merged into one story per event with every source linked; a web page, a daily email and public daily briefs, self-hostable with Docker Compose [![Online][Online icon]](https://www.yourtrace.online/)[![Chrome][Chrome icon]](https://chromewebstore.google.com/detail/trace-ai-tech-news-in-eve/cblkklekbejbbpcaihfogdmaoofmikbk)[![Open-Source Software][oss icon]](https://github.com/TarunTomar122/trace) ⭐ 13 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28![Freeware][freeware icon]![AI][AI icon][![MCP][MCP icon]](https://www.yourtrace.online/agents)
 * [RSSGROUND](https://www.rssground.com/) <sup>[273](https://t.me/s/aboutrss/273), [1109![Video][Video icon]](https://t.me/s/aboutrss/1109)</sup> ![Online][Online icon]
 * [Refind](https://refind.com/) <sup>[340](https://t.me/s/aboutrss/340)</sup> ![Online][Online icon][![][iPhone icon]](https://itunes.apple.com/app/refind-social-bookmarks/id1056141950)[![Android][Android icon]](https://play.google.com/store/apps/details?id=com.refind.android)
 * [USEPANDA](https://usepanda.com/) <sup>[340](https://t.me/s/aboutrss/340), [549](https://t.me/s/aboutrss/549)</sup> [![Online][Online icon]](https://usepanda.com/app/)[![Chrome][Chrome icon]](https://chrome.google.com/webstore/detail/panda-5-your-favorite-web/haafibkemckmbknhfkiiniobjpgkebko)[![][iPhone icon]](https://apps.apple.com/gb/app/panda-lite-browse-product/id934805959)
@@ -1040,10 +1040,10 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 #### multiple sources
 
-* [Huginn](https://github.com/huginn/huginn) ⭐ 50,669 | 🐛 688 | 🌐 Ruby | 📅 2026-11-29 <sup>[264](https://t.me/s/aboutrss/264), [272](https://t.me/s/aboutrss/272), [329](https://t.me/s/aboutrss/329), [855](https://t.me/s/aboutrss/855)</sup> [![Open-Source Software][oss icon]](https://github.com/huginn/huginn) ⭐ 50,669 | 🐛 688 | 🌐 Ruby | 📅 2026-11-29
-* [RSSHub](https://docs.rsshub.app/) <sup>[300](https://t.me/s/aboutrss/300), [352](https://t.me/s/aboutrss/352), [405](https://t.me/s/aboutrss/405), [422](https://t.me/s/aboutrss/422), [428](https://t.me/s/aboutrss/428), [443](https://t.me/s/aboutrss/443), [471](https://t.me/s/aboutrss/471), [474](https://t.me/s/aboutrss/474), [610](https://t.me/s/aboutrss/610), [800](https://t.me/s/aboutrss/800), [836](https://t.me/aboutrss/836), [892](https://t.me/aboutrss/892), [962](https://t.me/aboutrss/962), [982](https://t.me/s/aboutrss/982), [983](https://t.me/s/aboutrss/983), [1038](https://t.me/s/aboutrss/1038), [1040](https://t.me/s/aboutrss/1040), [1091](https://t.me/s/aboutrss/1091)</sup> [![Open-Source Software][oss icon]](https://github.com/DIYgod/RSSHub) ⭐ 47,455 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-30
+* [Huginn](https://github.com/huginn/huginn) ⭐ 50,681 | 🐛 689 | 🌐 Ruby | 📅 2026-11-30 <sup>[264](https://t.me/s/aboutrss/264), [272](https://t.me/s/aboutrss/272), [329](https://t.me/s/aboutrss/329), [855](https://t.me/s/aboutrss/855)</sup> [![Open-Source Software][oss icon]](https://github.com/huginn/huginn) ⭐ 50,681 | 🐛 689 | 🌐 Ruby | 📅 2026-11-30
+* [RSSHub](https://docs.rsshub.app/) <sup>[300](https://t.me/s/aboutrss/300), [352](https://t.me/s/aboutrss/352), [405](https://t.me/s/aboutrss/405), [422](https://t.me/s/aboutrss/422), [428](https://t.me/s/aboutrss/428), [443](https://t.me/s/aboutrss/443), [471](https://t.me/s/aboutrss/471), [474](https://t.me/s/aboutrss/474), [610](https://t.me/s/aboutrss/610), [800](https://t.me/s/aboutrss/800), [836](https://t.me/aboutrss/836), [892](https://t.me/aboutrss/892), [962](https://t.me/aboutrss/962), [982](https://t.me/s/aboutrss/982), [983](https://t.me/s/aboutrss/983), [1038](https://t.me/s/aboutrss/1038), [1040](https://t.me/s/aboutrss/1040), [1091](https://t.me/s/aboutrss/1091)</sup> [![Open-Source Software][oss icon]](https://github.com/DIYgod/RSSHub) ⭐ 47,473 | 🐛 21 | 🌐 TypeScript | 📅 2026-12-01
   * [RSSbot](https://github.com/yindaheng98/RSSBot) ⭐ 34 | 🐛 0 | 🌐 JavaScript | 📅 2025-04-14: connecting RSS feed generated by RSSHub and TTRSS <sup>[1337](https://t.me/s/aboutrss/1337)</sup> [![Open-Source Software][oss icon]](https://github.com/yindaheng98/RSSBot) ⭐ 34 | 🐛 0 | 🌐 JavaScript | 📅 2025-04-14
-* [RSS-Bridge](https://github.com/RSS-Bridge/rss-bridge/wiki) ⭐ 9,383 | 🐛 295 | 🌐 PHP | 📅 2026-11-25 <sup>[257](https://t.me/s/aboutrss/257), [469](https://t.me/s/aboutrss/469), [478](https://t.me/s/aboutrss/478)</sup> [![Open-Source Software][oss icon]](https://github.com/RSS-Bridge/rss-bridge) ⭐ 9,383 | 🐛 295 | 🌐 PHP | 📅 2026-11-25
+* [RSS-Bridge](https://github.com/RSS-Bridge/rss-bridge/wiki) ⭐ 9,385 | 🐛 296 | 🌐 PHP | 📅 2026-11-25 <sup>[257](https://t.me/s/aboutrss/257), [469](https://t.me/s/aboutrss/469), [478](https://t.me/s/aboutrss/478)</sup> [![Open-Source Software][oss icon]](https://github.com/RSS-Bridge/rss-bridge) ⭐ 9,385 | 🐛 296 | 🌐 PHP | 📅 2026-11-25
 * [RSS-proxy](https://rssproxy-v1.migor.org) <sup>[878](https://t.me/s/aboutrss/878)</sup> [![Open-Source Software][oss icon]](https://github.com/damoeb/rss-proxy) ⭐ 1,929 | 🐛 22 | 🌐 TypeScript | 📅 2025-01-06![Freeware][freeware icon]
 * [RSS Box](https://rssbox.herokuapp.com/) <sup>[581](https://t.me/s/aboutrss/581)</sup> [![Open-Source Software][oss icon]](https://github.com/stefansundin/rssbox) ⭐ 816 | 🐛 10 | 🌐 Ruby | 📅 2026-11-21![Freeware][freeware icon]
 * [RSS Worker](https://github.com/yllhwa/RSSWorker) ⭐ 809 | 🐛 1 | 🌐 JavaScript | 📅 2026-08-18 <sup>[1379](https://t.me/s/aboutrss/1379)</sup> [![Open-Source Software][oss icon]](https://github.com/yllhwa/RSSWorker) ⭐ 809 | 🐛 1 | 🌐 JavaScript | 📅 2026-08-18
@@ -1063,10 +1063,10 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 #### webpage/html
 
-* [FreshRSS 1.20.0](https://github.com/FreshRSS/FreshRSS/releases/tag/1.20.0) ⭐ 16,702 | 🐛 690 | 🌐 PHP | 📅 2026-11-29 <sup>[1256](https://t.me/s/aboutrss/1256)</sup> [![Open-Source Software][oss icon]](https://github.com/FreshRSS/FreshRSS/) ⭐ 16,702 | 🐛 690 | 🌐 PHP | 📅 2026-11-29
+* [FreshRSS 1.20.0](https://github.com/FreshRSS/FreshRSS/releases/tag/1.20.0) ⭐ 16,714 | 🐛 691 | 🌐 PHP | 📅 2026-11-30 <sup>[1256](https://t.me/s/aboutrss/1256)</sup> [![Open-Source Software][oss icon]](https://github.com/FreshRSS/FreshRSS/) ⭐ 16,714 | 🐛 691 | 🌐 PHP | 📅 2026-11-30
 * [RSS Please](https://www.wezm.net/v2/posts/2022/generate-rss-from-webpage/) <sup>[1249](https://t.me/s/aboutrss/1249)</sup> [![Open-Source Software][oss icon]](https://github.com/wezm/rsspls) ⭐ 420 | 🐛 8 | 🌐 Rust | 📅 2026-07-28
-* [PolitePol](http://politepol.com/) [![Open-Source Software][oss icon]](https://github.com/taroved/pol) ⭐ 403 | 🐛 38 | 🌐 Less | 📅 2026-03-15 <sup>[556](https://t.me/s/aboutrss/556)</sup>
-* [HTML2RSS](https://html2rss.github.io) <sup>[795](https://t.me/s/aboutrss/795)</sup> [![Open-Source Software][oss icon]](https://github.com/gildesmarais/html2rss) ⭐ 172 | 🐛 11 | 🌐 Ruby | 📅 2026-11-29
+* [PolitePol](http://politepol.com/) [![Open-Source Software][oss icon]](https://github.com/taroved/pol) ⭐ 404 | 🐛 38 | 🌐 Less | 📅 2026-03-15 <sup>[556](https://t.me/s/aboutrss/556)</sup>
+* [HTML2RSS](https://html2rss.github.io) <sup>[795](https://t.me/s/aboutrss/795)</sup> [![Open-Source Software][oss icon]](https://github.com/gildesmarais/html2rss) ⭐ 172 | 🐛 9 | 🌐 Ruby | 📅 2026-12-01
 * [rsstodolist](https://rsstodolist.eu/) <sup>[905](https://t.me/s/aboutrss/905)</sup> [![Open-Source Software][oss icon]](https://github.com/paulgreg/rsstodolist-appengine) ⚠️ Archived![Freeware][freeware icon]
 * [WebRSS](http://www.webrss.com/) <sup>[110](https://t.me/s/aboutrss/110)</sup> ![Freeware][freeware icon]
 * [Feedity](https://feedity.com/) <sup>[110](https://t.me/s/aboutrss/110)</sup>
@@ -1129,7 +1129,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 * [nitter](https://nitter.net) <sup>[645](https://t.me/s/aboutrss/645)</sup>[![Open-Source Software][oss icon]](https://github.com/zedeus/nitter) ⚠️ Archived![Freeware][freeware icon]
   * ~~[nitter.snopyta.org](https://nitter.snopyta.org/)~~ <sup>[680](https://t.me/s/aboutrss/680)</sup>
   * [Twiiit](https://twiiit.com/) <sup>[1084](https://t.me/s/aboutrss/1084)</sup>
-* [FxEmbed](https://docs.fxembed.com/guide/advanced/rss-atom-feeds/) : generates RSS 2.0 and Atom feeds for X/Twitter profiles, with media-only variants and a configurable item count [![Open-Source Software][oss icon]](https://github.com/FxEmbed/FxEmbed) ⭐ 6,015 | 🐛 95 | 🌐 TypeScript | 📅 2026-11-30![Online][Online icon]
+* [FxEmbed](https://docs.fxembed.com/guide/advanced/rss-atom-feeds/) : generates RSS 2.0 and Atom feeds for X/Twitter profiles, with media-only variants and a configurable item count [![Open-Source Software][oss icon]](https://github.com/FxEmbed/FxEmbed) ⭐ 6,021 | 🐛 96 | 🌐 TypeScript | 📅 2026-12-01![Online][Online icon]
 * [TwitRSS](http://twitrss.me/) [![Open-Source Software][oss icon]](https://github.com/ciderpunx/twitrssme) ⭐ 361 | 🐛 40 | 🌐 Perl | 📅 2022-05-25![Freeware][freeware icon]
 * [Queryfeed](https://queryfeed.net/) <sup>[225](https://t.me/s/aboutrss/225)</sup>
 * [rss.yuji.ne.jp](https://rss.yuji.ne.jp) <sup>[639](https://t.me/s/aboutrss/639)</sup>[![Open-Source Software][oss icon]](https://github.com/yujixr/twitfeed)![Freeware][freeware icon]
@@ -1151,8 +1151,8 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 #### GitHub
 
-* [GitHub Trending RSS](https://mshibanami.github.io/GitHubTrendingRSS/) <sup>[699](https://t.me/s/aboutrss/699)</sup> [![Open-Source Software][oss icon]](https://github.com/mshibanami/GitHubTrendingRSS) ⭐ 373 | 🐛 1 | 🌐 HTML | 📅 2026-11-29
-* [Banditore](https://bandito.re/) <sup>[629](https://t.me/s/aboutrss/629)</sup> : Gather new releases from your starred GitHub repositories and generate an Atom feed with them. [![Open-Source Software][oss icon]](https://github.com/j0k3r/banditore) ⭐ 142 | 🐛 1 | 🌐 PHP | 📅 2026-11-27
+* [GitHub Trending RSS](https://mshibanami.github.io/GitHubTrendingRSS/) <sup>[699](https://t.me/s/aboutrss/699)</sup> [![Open-Source Software][oss icon]](https://github.com/mshibanami/GitHubTrendingRSS) ⭐ 373 | 🐛 1 | 🌐 HTML | 📅 2026-11-30
+* [Banditore](https://bandito.re/) <sup>[629](https://t.me/s/aboutrss/629)</sup> : Gather new releases from your starred GitHub repositories and generate an Atom feed with them. [![Open-Source Software][oss icon]](https://github.com/j0k3r/banditore) ⭐ 142 | 🐛 0 | 🌐 PHP | 📅 2026-11-30
 * [gh-feed](http://gh-feed.imsun.net) <sup>[507](https://t.me/s/aboutrss/507)</sup> : Generate RSS feed from GitHub Issues [![Open-Source Software][oss icon]](https://github.com/imsun/gh-feed) ⭐ 63 | 🐛 2 | 🌐 JavaScript | 📅 2018-10-04
 * [Feed the Star](https://feed-the-star.herokuapp.com/) <sup>[626](https://t.me/s/aboutrss/626)</sup> : Feed you with someone's GitHub star [![Open-Source Software][oss icon]](https://github.com/geekdada/feed-the-star) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2022-01-09
 * [opml-gen](https://opml.bb8.fun/) <sup>[579](https://t.me/s/aboutrss/579)</sup> : Generate an OPML file for your starred repositories on GitHub [![Open-Source Software][oss icon]](https://git.captnemo.in/nemo/opml-gen)
@@ -1160,11 +1160,11 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 #### ProductHunt
 
-* [ProductHunt daily RSS feed](https://github.com/headllines/producthunt-daily-rss) ⭐ 42 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-29 <sup>[918](https://t.me/s/aboutrss/918)</sup> [![Open-Source Software][oss icon]](https://github.com/headllines/producthunt-daily-rss) ⭐ 42 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-29
+* [ProductHunt daily RSS feed](https://github.com/headllines/producthunt-daily-rss) ⭐ 42 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-30 <sup>[918](https://t.me/s/aboutrss/918)</sup> [![Open-Source Software][oss icon]](https://github.com/headllines/producthunt-daily-rss) ⭐ 42 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-30
 
 #### Matters
 
-* [RSSHub Radar](https://diygod.me/rsshub-radar/)<sup> [455](https://t.me/s/aboutrss/455)</sup> [![Chrome][Chrome icon]](https://chrome.google.com/webstore/detail/kefjpfngnndepjbopdmoebkipbgkggaa)[![Open-Source Software][oss icon]](https://github.com/DIYgod/RSSHub-Radar) ⭐ 7,437 | 🐛 33 | 🌐 TypeScript | 📅 2026-11-27
+* [RSSHub Radar](https://diygod.me/rsshub-radar/)<sup> [455](https://t.me/s/aboutrss/455)</sup> [![Chrome][Chrome icon]](https://chrome.google.com/webstore/detail/kefjpfngnndepjbopdmoebkipbgkggaa)[![Open-Source Software][oss icon]](https://github.com/DIYgod/RSSHub-Radar) ⭐ 7,436 | 🐛 36 | 🌐 TypeScript | 📅 2026-11-30
 * [FetchRSS](http://fetchrss.com/) <sup>[427](https://t.me/s/aboutrss/427)</sup>
 
 #### Telegram
@@ -1181,7 +1181,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 #### Hacker News
 
-* [Hacker News Digest](http://hackernews.betacat.io/) <sup>[802](https://t.me/s/aboutrss/802)</sup> [![Open-Source Software][oss icon]](https://github.com/polyrabbit/hacker-news-digest) ⭐ 754 | 🐛 12 | 🌐 Python | 📅 2026-11-28![Freeware][freeware icon]
+* [Hacker News Digest](http://hackernews.betacat.io/) <sup>[802](https://t.me/s/aboutrss/802)</sup> [![Open-Source Software][oss icon]](https://github.com/polyrabbit/hacker-news-digest) ⭐ 754 | 🐛 12 | 🌐 Python | 📅 2026-12-01![Freeware][freeware icon]
 * [Realtime RSS feeds for *Hacker News*](https://hnrss.org) <sup>[465](https://t.me/s/aboutrss/465)</sup> [![Open-Source Software][oss icon]](https://github.com/edavis/hnrss) ⭐ 1 | 🐛 0 | 📅 2021-11-28![Freeware][freeware icon]
 * [Headllines](https://headllines.com/) <sup>[796](https://t.me/s/aboutrss/796)</sup> [![Open-Source Software][oss icon]](https://github.com/headllines)![Freeware][freeware icon]
 * [Hacker News RSS Feed for Busy People](https://hackernewsrss.com/) <sup>[1371](https://t.me/s/aboutrss/1371)</sup> ![Freeware][freeware icon]
@@ -1219,10 +1219,10 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 #### Annotation / Bookmarking
 
-* [Omnivore](https://omnivore.app/) <sup>[1368](https://t.me/s/aboutrss/1368)</sup> [![Open-Source Software][oss icon]](https://github.com/omnivore-app/omnivore) ⭐ 16,442 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-23
-* [wallabag](https://wallabag.org/en) <sup>[1057](https://t.me/s/aboutrss/1057)</sup> [![Open-Source Software][oss icon]](https://github.com/wallabag/wallabag) ⭐ 13,076 | 🐛 740 | 🌐 PHP | 📅 2026-11-29
+* [Omnivore](https://omnivore.app/) <sup>[1368](https://t.me/s/aboutrss/1368)</sup> [![Open-Source Software][oss icon]](https://github.com/omnivore-app/omnivore) ⭐ 16,442 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-30
+* [wallabag](https://wallabag.org/en) <sup>[1057](https://t.me/s/aboutrss/1057)</sup> [![Open-Source Software][oss icon]](https://github.com/wallabag/wallabag) ⭐ 13,076 | 🐛 732 | 🌐 PHP | 📅 2026-11-30
 * [LinkAce](https://www.linkace.org/) [![Open-Source Software][oss icon]](https://github.com/Kovah/LinkAce/) ⭐ 3,354 | 🐛 60 | 🌐 PHP | 📅 2026-11-30
-* [Hypothesis](https://hypothes.is) <sup>[727](https://t.me/s/aboutrss/727)</sup> [![Open-Source Software][oss icon]](https://github.com/hypothesis/h) ⭐ 3,190 | 🐛 227 | 🌐 Python | 📅 2026-11-24
+* [Hypothesis](https://hypothes.is) <sup>[727](https://t.me/s/aboutrss/727)</sup> [![Open-Source Software][oss icon]](https://github.com/hypothesis/h) ⭐ 3,191 | 🐛 228 | 🌐 Python | 📅 2026-12-01
 * [Notado](https://notado.app/) <sup>[735](https://t.me/s/aboutrss/735)</sup>
 * [Pinboard](http://pinboard.in/) <sup>[737](https://t.me/s/aboutrss/737)</sup>
 * [Delicious](http://del.icio.us) <sup>[737](https://t.me/s/aboutrss/737)</sup>
@@ -1277,11 +1277,11 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 #### Wechat Subscription Accounts (微信公众号)
 
-* [Huginn](https://github.com/huginn/huginn) ⭐ 50,669 | 🐛 688 | 🌐 Ruby | 📅 2026-11-29 <sup>[195](https://t.me/s/aboutrss/195), [528](https://t.me/s/aboutrss/528)</sup> [![Open-Source Software][oss icon]](https://github.com/huginn/huginn) ⭐ 50,669 | 🐛 688 | 🌐 Ruby | 📅 2026-11-29
-* [RSSHub](https://docs.rsshub.app/new-media.html#wei-xin) <sup>[195](https://t.me/s/aboutrss/195), [953](https://t.me/s/aboutrss/953)</sup> [![Open-Source Software][oss icon]](https://github.com/DIYgod/RSSHub) ⭐ 47,455 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-30
+* [Huginn](https://github.com/huginn/huginn) ⭐ 50,681 | 🐛 689 | 🌐 Ruby | 📅 2026-11-30 <sup>[195](https://t.me/s/aboutrss/195), [528](https://t.me/s/aboutrss/528)</sup> [![Open-Source Software][oss icon]](https://github.com/huginn/huginn) ⭐ 50,681 | 🐛 689 | 🌐 Ruby | 📅 2026-11-30
+* [RSSHub](https://docs.rsshub.app/new-media.html#wei-xin) <sup>[195](https://t.me/s/aboutrss/195), [953](https://t.me/s/aboutrss/953)</sup> [![Open-Source Software][oss icon]](https://github.com/DIYgod/RSSHub) ⭐ 47,473 | 🐛 21 | 🌐 TypeScript | 📅 2026-12-01
 * [WeWe RSS](https://github.com/cooderl/wewe-rss/) ⚠️ Archived <sup>[1423](https://t.me/s/aboutrss/1423)</sup>
 * [Liuli](https://github.com/liuli-io/liuli) ⭐ 882 | 🐛 12 | 🌐 Python | 📅 2026-10-31 <sup>[1167](https://t.me/s/aboutrss/1167)</sup>
-* [瓦斯阅读](https://qnmlgb.tech/) <sup>[349](https://t.me/s/aboutrss/349)</sup> [![Open-Source Software][oss icon]](https://github.com/tenpiece/wxrss) ⭐ 295 | 🐛 6 | 📅 2021-01-06
+* [瓦斯阅读](https://qnmlgb.tech/) <sup>[349](https://t.me/s/aboutrss/349)</sup> [![Open-Source Software][oss icon]](https://github.com/tenpiece/wxrss) ⭐ 294 | 🐛 6 | 📅 2021-01-06
 * [瞅啥](http://www.gzhshoulu.wang/) <sup>[131](https://t.me/s/aboutrss/131)</sup>
 * [WeRSS](https://werss.app/) <sup>[133](https://t.me/s/aboutrss/133), [195](https://t.me/s/aboutrss/195)</sup>
 * [今天看啥](http://www.jintiankansha.me/) <sup>[195](https://t.me/s/aboutrss/195)</sup>
@@ -1319,7 +1319,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 #### Bluesky
 
-* [FxEmbed](https://docs.fxembed.com/guide/advanced/rss-atom-feeds/) : generates RSS 2.0 and Atom feeds for Bluesky profiles, with media-only variants and a configurable item count [![Open-Source Software][oss icon]](https://github.com/FxEmbed/FxEmbed) ⭐ 6,015 | 🐛 95 | 🌐 TypeScript | 📅 2026-11-30![Online][Online icon]
+* [FxEmbed](https://docs.fxembed.com/guide/advanced/rss-atom-feeds/) : generates RSS 2.0 and Atom feeds for Bluesky profiles, with media-only variants and a configurable item count [![Open-Source Software][oss icon]](https://github.com/FxEmbed/FxEmbed) ⭐ 6,021 | 🐛 96 | 🌐 TypeScript | 📅 2026-12-01![Online][Online icon]
 
 ### RSS Editor
 
@@ -1333,13 +1333,13 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 ### RSS2KINDLE
 
-* [KOReader](http://koreader.rocks/) <sup>[1183](https://t.me/s/aboutrss/1183)</sup> [![Open-Source Software][oss icon]](https://github.com/koreader/koreader/tree/master/plugins/newsdownloader.koplugin) ⭐ 31,449 | 🐛 1,409 | 🌐 Lua | 📅 2026-11-29![Freeware][freeware icon]
+* [KOReader](http://koreader.rocks/) <sup>[1183](https://t.me/s/aboutrss/1183)</sup> [![Open-Source Software][oss icon]](https://github.com/koreader/koreader/tree/master/plugins/newsdownloader.koplugin) ⭐ 31,478 | 🐛 1,414 | 🌐 Lua | 📅 2026-12-01![Freeware][freeware icon]
 * [Kindle Ear](https://github.com/cdhigh/KindleEar) ⭐ 2,888 | 🐛 0 | 🌐 Python | 📅 2026-11-27 <sup>[13](https://t.me/s/aboutrss/13), [26](https://t.me/s/aboutrss/26), [247](https://t.me/s/aboutrss/247)</sup> [![Open-Source Software][oss icon]](https://github.com/cdhigh/KindleEar) ⭐ 2,888 | 🐛 0 | 🌐 Python | 📅 2026-11-27
 * [Platypush](https://platypush.readthedocs.io/en/latest/) <sup>[315](https://t.me/s/aboutrss/315)</sup> [![Open-Source Software][oss icon]](https://github.com/BlackLight/platypush) ⭐ 317 | 🐛 13 | 🌐 Python | 📅 2026-11-29
 * [RSStoKindle](https://www.rsstokindle.com/) [![Online][Online icon]](https://www.rsstokindle.com/)![Freeware][freeware icon]
 * [WhereMyLife](http://wheremylife.cn/) <sup>[26](https://t.me/s/aboutrss/26), [88](https://t.me/s/aboutrss/88), [284](https://t.me/s/aboutrss/284), [1056![Video][Video icon]](https://t.me/s/aboutrss/1056)</sup> ![Freeware][freeware icon]
 * [Reabble](https://reabble.com/) ([中国镜像](https://reabble.cn/)) <sup>[26](https://t.me/s/aboutrss/26), [1056![Video][Video icon]](https://t.me/s/aboutrss/1056)</sup>
-  * [Reabble for Android](https://github.com/zmk-ink/reabble-android) ⭐ 133 | 🐛 0 | 🌐 Java | 📅 2026-04-08 <sup>[1333](https://t.me/s/aboutrss/1333)</sup>: A third-party app [![Open-Source Software][oss icon]](https://github.com/zmk-ink/reabble-android) ⭐ 133 | 🐛 0 | 🌐 Java | 📅 2026-04-08
+  * [Reabble for Android](https://github.com/zmk-ink/reabble-android) ⭐ 134 | 🐛 0 | 🌐 Java | 📅 2026-04-08 <sup>[1333](https://t.me/s/aboutrss/1333)</sup>: A third-party app [![Open-Source Software][oss icon]](https://github.com/zmk-ink/reabble-android) ⭐ 134 | 🐛 0 | 🌐 Java | 📅 2026-04-08
 * [Kindle4RSS](http://kindle4rss.com/) ([中国镜像](https://inkread.com/))
 * [Calibre](https://calibre-ebook.com/) <sup>[781](https://t.me/s/aboutrss/781)</sup>
 * [Ktool](https://ktool.io/) <sup>[1291](https://t.me/s/aboutrss/1291)</sup>
@@ -1406,7 +1406,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 ### RSS2TelegramChannel
 
-* [RSS to Telegram Bot](https://t.me/RSStT_Bot) <sup>[786](https://t.me/s/aboutrss/786), [1102](https://t.me/s/aboutrss/1102)</sup> [![Open-Source Software][oss icon]](https://github.com/Rongronggg9/RSS-to-Telegram-Bot) ⭐ 2,184 | 🐛 57 | 🌐 Python | 📅 2026-11-24
+* [RSS to Telegram Bot](https://t.me/RSStT_Bot) <sup>[786](https://t.me/s/aboutrss/786), [1102](https://t.me/s/aboutrss/1102)</sup> [![Open-Source Software][oss icon]](https://github.com/Rongronggg9/RSS-to-Telegram-Bot) ⭐ 2,185 | 🐛 58 | 🌐 Python | 📅 2026-12-01
 * [rss\_bot](https://t.me/rss_bot) <sup>[705](https://t.me/s/aboutrss/705)</sup>
 * [PosterBot](https://t.me/pstrbot) <sup>[705](https://t.me/s/aboutrss/705)</sup>
 * [rssPubBot](https://t.me/rssPubBot) <sup>[705](https://t.me/s/aboutrss/705)</sup>
@@ -1419,7 +1419,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 ### RSS2SPEECH
 
-* [FeedMe](https://github.com/seazon/FeedMe/blob/master/README.md) ⭐ 356 | 🐛 61 | 📅 2026-11-28 <sup>[135](https://t.me/s/aboutrss/135), [136](https://t.me/s/aboutrss/136), [161](https://t.me/s/aboutrss/161), [331](https://t.me/s/aboutrss/331), [342](https://t.me/s/aboutrss/342)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=com.seazon.feedme)
+* [FeedMe](https://github.com/seazon/FeedMe/blob/master/README.md) ⭐ 357 | 🐛 63 | 📅 2026-11-28 <sup>[135](https://t.me/s/aboutrss/135), [136](https://t.me/s/aboutrss/136), [161](https://t.me/s/aboutrss/161), [331](https://t.me/s/aboutrss/331), [342](https://t.me/s/aboutrss/342)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=com.seazon.feedme)
 * [Feedly action for Google Assistant](https://blog.feedly.com/hey-google-talk-to-feedly/) <sup>[292](https://t.me/s/aboutrss/292)</sup>
 * [Narro](https://www.narro.co/rss-feeds) <sup>[412](https://t.me/s/aboutrss/412)</sup>
 * Plenary <sup>[516](https://t.me/s/aboutrss/516), [632](https://t.me/s/aboutrss/632)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=com.spians.plenary)
@@ -1437,7 +1437,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 #### For website
 
-* [Glance](https://github.com/glanceapp/glance) ⭐ 38,422 | 🐛 325 | 🌐 Go | 📅 2026-11-29 <sup>[1454](https://t.me/s/aboutrss/1454)</sup> [![Open-Source Software][oss icon]](https://github.com/glanceapp/glance) ⭐ 38,422 | 🐛 325 | 🌐 Go | 📅 2026-11-29
+* [Glance](https://github.com/glanceapp/glance) ⭐ 38,440 | 🐛 325 | 🌐 Go | 📅 2026-11-29 <sup>[1454](https://t.me/s/aboutrss/1454)</sup> [![Open-Source Software][oss icon]](https://github.com/glanceapp/glance) ⭐ 38,440 | 🐛 325 | 🌐 Go | 📅 2026-11-29
 * [MOONMOON](https://moonmoon.org/) <sup>[648](https://t.me/s/aboutrss/648)</sup> [![Open-Source Software][oss icon]](https://github.com/moonmoon/moonmoon) ⭐ 159 | 🐛 35 | 🌐 PHP | 📅 2023-04-19
 * [feedwind](https://feed.mikle.com/) <sup>[233](https://t.me/s/aboutrss/233)</sup>
 * [Feedzy RSS Feeds for WordPress](https://themeisle.com/plugins/feedzy-rss-feeds/) <sup>[239](https://t.me/s/aboutrss/239)</sup>
@@ -1475,8 +1475,8 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 ### RSS2ARCHIVE
 
-* [Karakeep](https://github.com/karakeep-app/karakeep) ⭐ 30,945 | 🐛 739 | 🌐 TypeScript | 📅 2026-11-29
-* [ArchiveBox](https://archivebox.io/) <sup>[560](https://t.me/s/aboutrss/560)</sup> [![Open-Source Software][oss icon]](https://github.com/pirate/ArchiveBox) ⭐ 29,125 | 🐛 153 | 🌐 Python | 📅 2026-11-29
+* [Karakeep](https://github.com/karakeep-app/karakeep) ⭐ 30,976 | 🐛 740 | 🌐 TypeScript | 📅 2026-11-29
+* [ArchiveBox](https://archivebox.io/) <sup>[560](https://t.me/s/aboutrss/560)</sup> [![Open-Source Software][oss icon]](https://github.com/pirate/ArchiveBox) ⭐ 29,133 | 🐛 154 | 🌐 Python | 📅 2026-12-01
 * [Django link archive](https://github.com/rumca-js/Django-link-archive) ⭐ 151 | 🐛 237 | 🌐 Python | 📅 2026-11-27
 * [RSS Librarian](https://www.rsslibrarian.ch/librarian.php) [![Open-Source Software][oss icon]](https://github.com/thefranke/rss-librarian) ⭐ 54 | 🐛 7 | 🌐 PHP | 📅 2026-09-08
 
@@ -1486,7 +1486,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 #### RSS2GitHubProfile
 
-* [Blog post workflow](https://github.com/marketplace/actions/blog-post-workflow) <sup>[764](https://t.me/s/aboutrss/764)</sup> [![Open-Source Software][oss icon]](https://github.com/gautamkrishnar/blog-post-workflow) ⭐ 3,455 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-29
+* [Blog post workflow](https://github.com/marketplace/actions/blog-post-workflow) <sup>[764](https://t.me/s/aboutrss/764)</sup> [![Open-Source Software][oss icon]](https://github.com/gautamkrishnar/blog-post-workflow) ⭐ 3,457 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-29
 
 ### RSS2DISCORD
 
@@ -1498,7 +1498,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 ### RSS2Notification
 
 * [INK RSS](https://channel.1nk.workers.dev/channel) <sup>[1078](https://t.me/s/aboutrss/1078)</sup> [![Open-Source Software][oss icon]](https://github.com/pureink/inkrss) ⚠️ Archived![Freeware][freeware icon]
-* [Topic Watch](https://github.com/0xzerolight/topic_watch) ⭐ 17 | 🐛 0 | 🌐 Python | 📅 2026-11-27 : self-hosted news monitor that uses an LLM to only notify on genuinely new information [![Open-Source Software][oss icon]](https://github.com/0xzerolight/topic_watch) ⭐ 17 | 🐛 0 | 🌐 Python | 📅 2026-11-27![Freeware][freeware icon]![AI][AI icon]
+* [Topic Watch](https://github.com/0xzerolight/topic_watch) ⭐ 17 | 🐛 0 | 🌐 Python | 📅 2026-11-30 : self-hosted news monitor that uses an LLM to only notify on genuinely new information [![Open-Source Software][oss icon]](https://github.com/0xzerolight/topic_watch) ⭐ 17 | 🐛 0 | 🌐 Python | 📅 2026-11-30![Freeware][freeware icon]![AI][AI icon]
 * [BalloonRSS](https://embyt.github.io/balloonrss/index.html) <sup>[851](https://t.me/s/aboutrss/851)</sup> [![Windows][Windows icon]](https://embyt.github.io/balloonrss/download.html)[![Open-Source Software][oss icon]](https://github.com/embyt/balloonrss) ⭐ 16 | 🐛 2 | 🌐 C# | 📅 2023-06-14![Freeware][freeware icon]
 * [Truepush](https://www.truepush.com/blog/rss-to-push-notifications/) <sup>[797](https://t.me/s/aboutrss/797)</sup>
 * [pushMonkey](https://blog.getpushmonkey.com/automate-push-notifications-rss-feeds/) <sup>[797](https://t.me/s/aboutrss/797)</sup>
@@ -1564,8 +1564,8 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 ### Toolbox
 
-* [FeedCraft](https://github.com/Colin-XKL/FeedCraft) ⭐ 313 | 🐛 42 | 🌐 Go | 📅 2026-11-28: an RSS middleware in Go that translates, extracts full text, renders JS-heavy pages, and summarizes or filters items with an LLM [![Open-Source Software][oss icon]](https://github.com/Colin-XKL/FeedCraft) ⭐ 313 | 🐛 42 | 🌐 Go | 📅 2026-11-28![Freeware][freeware icon]![AI][AI icon]
-* [RSSBrew](https://github.com/yinan-c/RSSBrew) ⭐ 300 | 🐛 2 | 🌐 Python | 📅 2026-08-29 <sup>[1465](https://t.me/s/aboutrss/1465)</sup> [![Open-Source Software][oss icon]](https://github.com/yinan-c/RSSBrew) ⭐ 300 | 🐛 2 | 🌐 Python | 📅 2026-08-29
+* [FeedCraft](https://github.com/Colin-XKL/FeedCraft) ⭐ 313 | 🐛 43 | 🌐 Go | 📅 2026-11-30: an RSS middleware in Go that translates, extracts full text, renders JS-heavy pages, and summarizes or filters items with an LLM [![Open-Source Software][oss icon]](https://github.com/Colin-XKL/FeedCraft) ⭐ 313 | 🐛 43 | 🌐 Go | 📅 2026-11-30![Freeware][freeware icon]![AI][AI icon]
+* [RSSBrew](https://github.com/yinan-c/RSSBrew) ⭐ 301 | 🐛 2 | 🌐 Python | 📅 2026-08-29 <sup>[1465](https://t.me/s/aboutrss/1465)</sup> [![Open-Source Software][oss icon]](https://github.com/yinan-c/RSSBrew) ⭐ 301 | 🐛 2 | 🌐 Python | 📅 2026-08-29
 * [rss-tools](https://adulau.github.io/rss-tools/): A set of crappy Python scripts to handle RSS in an Unix way [![Open-Source Software][oss icon]](https://github.com/adulau/rss-tools/) ⭐ 50 | 🐛 1 | 🌐 Python | 📅 2026-06-07
 * [RSS Gizmos](https://rssgizmos.com/) <sup>[1326](https://t.me/s/aboutrss/1326)</sup>
 * [feedless](https://feedless.org/getting-started) <sup>[1340](https://t.me/s/aboutrss/1340)</sup> [![Open-Source Software][oss icon]](https://github.com/damoeb/feedless)
@@ -1573,9 +1573,9 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 ### Full Article Extractors
 
-* [简悦](http://ksria.com/simpread/docs/#/RSSReader) <sup>[880](https://t.me/s/aboutrss/880)</sup> [![Open-Source Software][oss icon]](https://github.com/Kenshin/simpread/) ⭐ 8,760 | 🐛 2,158 | 🌐 JavaScript | 📅 2026-09-05
+* [简悦](http://ksria.com/simpread/docs/#/RSSReader) <sup>[880](https://t.me/s/aboutrss/880)</sup> [![Open-Source Software][oss icon]](https://github.com/Kenshin/simpread/) ⭐ 8,759 | 🐛 2,159 | 🌐 JavaScript | 📅 2026-09-05
 * [~~FeedOcean: Full Text RSS Feed~~](https://rss2full.feedocean.com/) <sup>[594](https://t.me/s/aboutrss/594)</sup> [![Open-Source Software][oss icon]](https://github.com/feedocean/rss2full) ⭐ 87 | 🐛 2 | 🌐 Go | 📅 2020-03-17
-* [fulltextrssplz](https://fulltextrssplz.whtsky.me/) <sup>[717](https://t.me/s/aboutrss/717)</sup> [![Open-Source Software][oss icon]](https://github.com/whtsky/fulltextrssplz) ⭐ 31 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-25
+* [fulltextrssplz](https://fulltextrssplz.whtsky.me/) <sup>[717](https://t.me/s/aboutrss/717)</sup> [![Open-Source Software][oss icon]](https://github.com/whtsky/fulltextrssplz) ⭐ 31 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-30
 * [Full-Text RSS](https://www.fivefilters.org/full-text-rss/) <sup>[245](https://t.me/s/aboutrss/245), [437](https://t.me/s/aboutrss/437)</sup>
 * [Full Content RSS](http://fullcontentrss.com/) <sup>[246](https://t.me/s/aboutrss/246)</sup>
 * [Full Text RSS](https://www.freefullrss.com/) ![Freeware][freeware icon]
@@ -1636,7 +1636,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 ### Obtain translated RSS feed
 
-* [RSS-Translation](https://tjsky.github.io/RSS-Translation/) <sup>[1324](https://t.me/s/aboutrss/1324)</sup> [![Open-Source Software][oss icon]](https://github.com/tjsky/Rss-Translation/) ⭐ 47 | 🐛 0 | 🌐 Python | 📅 2026-11-29
+* [RSS-Translation](https://tjsky.github.io/RSS-Translation/) <sup>[1324](https://t.me/s/aboutrss/1324)</sup> [![Open-Source Software][oss icon]](https://github.com/tjsky/Rss-Translation/) ⭐ 47 | 🐛 0 | 🌐 Python | 📅 2026-12-01
 * [a Google Script](https://www.labnol.org/internet/google-translate-rss-feeds/5110/) <sup>[712](https://t.me/s/aboutrss/712)</sup>
 * [by Using Javascript](https://8430177.github.io/post/jiang-rss-yuan-fan-yi-cheng-zhi-ding-yu-yan-hou-fan-hui/) <sup>[904](https://t.me/s/aboutrss/904)</sup>
 * [Use Google Sheet translate RSS item content](https://twitter.com/LorandBodo/status/1414887449189396510) <sup>[1070](https://t.me/s/aboutrss/1070)</sup>
@@ -1646,7 +1646,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,999
 
 So a new user can see something other than a wall of raw XML.  Note that XSLT is going to be deprecated by the browsers.
 
-* [pretty-feed-v3](https://github.com/genmon/aboutfeeds/blob/main/tools/pretty-feed-v3.xsl) ⭐ 271 | 🐛 26 | 🌐 XSLT | 📅 2025-07-01 <sup>[965](https://t.me/s/aboutrss/965)</sup>
+* [pretty-feed-v3](https://github.com/genmon/aboutfeeds/blob/main/tools/pretty-feed-v3.xsl) ⭐ 272 | 🐛 26 | 🌐 XSLT | 📅 2025-07-01 <sup>[965](https://t.me/s/aboutrss/965)</sup>
 * [RSS style with XSL](https://lepture.com/en/2019/rss-style-with-xsl) <sup>[403](https://t.me/s/aboutrss/403)</sup>
 * [RSS.Style](https://www.rss.style/): now via Javascript instead of XSLT (formerly feed.style) <sup>[1400](https://t.me/s/aboutrss/1400)</sup>
 * [StreamBurner](https://git.xmpp-it.net/sch/StreamBurner/src/branch/main/xsl)
@@ -1654,7 +1654,7 @@ So a new user can see something other than a wall of raw XML.  Note that XSLT is
 
 ### Landing page for RSS Feed
 
-* [RSS.Beauty](https://rss.beauty) <sup>[1495](https://t.me/s/aboutrss/1495)</sup> [![Open-Source Software][oss icon]](https://github.com/ccbikai/RSS.Beauty) ⭐ 479 | 🐛 11 | 🌐 Astro | 📅 2025-12-20![Freeware][freeware icon]
+* [RSS.Beauty](https://rss.beauty) <sup>[1495](https://t.me/s/aboutrss/1495)</sup> [![Open-Source Software][oss icon]](https://github.com/ccbikai/RSS.Beauty) ⭐ 478 | 🐛 11 | 🌐 Astro | 📅 2025-12-20![Freeware][freeware icon]
 * [IndieFeed.link](https://indiefeed.link/) <sup>[1418](https://t.me/s/aboutrss/1418)</sup> [![Open-Source Software][oss icon]](https://github.com/lostatc/indiefeed.link) ⭐ 12 | 🐛 0 | 🌐 TypeScript | 📅 2024-09-17![Freeware][freeware icon]
 
 ### Retrieve old items from a RSS feed
@@ -1684,8 +1684,8 @@ So a new user can see something other than a wall of raw XML.  Note that XSLT is
 
 ### RSS Feed Finding/Detection
 
-* [RSSHub Radar](https://diygod.me/rsshub-radar/) <sup>[47](https://t.me/s/aboutrss/47), [116](https://t.me/s/aboutrss/116)</sup> [![][Chrome icon]](https://chrome.google.com/webstore/detail/kefjpfngnndepjbopdmoebkipbgkggaa)[![Firefox][Firefox icon]](https://addons.mozilla.org/zh-CN/firefox/addon/rsshub-radar/)[![Windows][Windows icon]](https://microsoftedge.microsoft.com/addons/detail/gangkeiaobmjcjokiofpkfpcobpbmnln)[![Open-Source Software][oss icon]](https://github.com/DIYgod/RSSHub-Radar) ⭐ 7,437 | 🐛 33 | 🌐 TypeScript | 📅 2026-11-27
-* [RSSBud](https://github.com/Cay-Zhang/RSSBud) ⭐ 1,547 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-29 <sup>[816](https://t.me/s/aboutrss/816), [910](https://t.me/s/aboutrss/910), [1064](https://t.me/s/aboutrss/1064), [1356](https://t.me/s/aboutrss/1356)</sup> : iOS-version RSSHub Radar [![iOS][iPhone icon]](https://apps.apple.com/us/app/rssbud/id1531443645)[![Open-Source Software][oss icon]](https://github.com/Cay-Zhang/RSSBud) ⭐ 1,547 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-29
+* [RSSHub Radar](https://diygod.me/rsshub-radar/) <sup>[47](https://t.me/s/aboutrss/47), [116](https://t.me/s/aboutrss/116)</sup> [![][Chrome icon]](https://chrome.google.com/webstore/detail/kefjpfngnndepjbopdmoebkipbgkggaa)[![Firefox][Firefox icon]](https://addons.mozilla.org/zh-CN/firefox/addon/rsshub-radar/)[![Windows][Windows icon]](https://microsoftedge.microsoft.com/addons/detail/gangkeiaobmjcjokiofpkfpcobpbmnln)[![Open-Source Software][oss icon]](https://github.com/DIYgod/RSSHub-Radar) ⭐ 7,436 | 🐛 36 | 🌐 TypeScript | 📅 2026-11-30
+* [RSSBud](https://github.com/Cay-Zhang/RSSBud) ⭐ 1,547 | 🐛 8 | 🌐 JavaScript | 📅 2026-12-01 <sup>[816](https://t.me/s/aboutrss/816), [910](https://t.me/s/aboutrss/910), [1064](https://t.me/s/aboutrss/1064), [1356](https://t.me/s/aboutrss/1356)</sup> : iOS-version RSSHub Radar [![iOS][iPhone icon]](https://apps.apple.com/us/app/rssbud/id1531443645)[![Open-Source Software][oss icon]](https://github.com/Cay-Zhang/RSSBud) ⭐ 1,547 | 🐛 8 | 🌐 JavaScript | 📅 2026-12-01
 * [RSSAid](https://github.com/lt94/RSSAid/) ⭐ 1,363 | 🐛 1 | 🌐 Dart | 📅 2026-08-28 <sup>[911](https://t.me/s/aboutrss/911), [1475](https://t.me/s/aboutrss/1475)</sup> : Android-version RSSHub Radar [![Android][Android icon]](https://github.com/lt94/RSSAid/releases) ⭐ 1,363 | 🐛 1 | 🌐 Dart | 📅 2026-08-28[![Open-Source Software][oss icon]](https://github.com/lt94/RSSAid/) ⭐ 1,363 | 🐛 1 | 🌐 Dart | 📅 2026-08-28![Freeware][freeware icon]
 * [Easy to RSS](https://idealclover.top/projects.html) [![][Chrome icon]](https://chrome.google.com/webstore/detail/easy-to-rss/hbcmpkcpbnecinpngdnfbnknfkdpdfli)[![Firefox][Firefox icon]](https://addons.mozilla.org/zh-CN/firefox/addon/easy-to-rss/)[![Open-Source Software][oss icon]](https://github.com/idealclover/easy-to-rss) ⭐ 455 | 🐛 14 | 🌐 JavaScript | 📅 2022-02-11
 * [Get RSS Feed URL](https://github.com/shevabam/get-rss-feed-url-extension) ⭐ 302 | 🐛 8 | 🌐 JavaScript | 📅 2026-08-25 [![Chrome][Chrome icon]](https://chrome.google.com/webstore/detail/get-rss-feed-url/kfghpdldaipanmkhfpdcjglncmilendn)[![Open-Source Software][oss icon]](https://github.com/shevabam/get-rss-feed-url-extension) ⭐ 302 | 🐛 8 | 🌐 JavaScript | 📅 2026-08-25![Freeware][freeware icon]
@@ -1752,10 +1752,10 @@ So a new user can see something other than a wall of raw XML.  Note that XSLT is
 ## 🏗️ Tools for parsing / decoding RSS
 
 * [SimplePie](https://simplepie.org/): A simple Atom/RSS parsing library for PHP <sup>[1426](https://t.me/s/aboutrss/1426)</sup> [![Open-Source Software][oss icon]](https://github.com/simplepie/simplepie/) ⭐ 1,578 | 🐛 89 | 🌐 PHP | 📅 2026-11-12
-* [Feedsmith](https://feedsmith.dev/): A fast JavaScript and TypeScript library for parsing and generating RSS, Atom, RDF, JSON Feed and OPML, with support for 30+ namespaces [![Open-Source Software][oss icon]](https://github.com/macieklamberski/feedsmith) ⭐ 640 | 🐛 45 | 🌐 TypeScript | 📅 2026-11-29
+* [Feedsmith](https://feedsmith.dev/): A fast JavaScript and TypeScript library for parsing and generating RSS, Atom, RDF, JSON Feed and OPML, with support for 30+ namespaces [![Open-Source Software][oss icon]](https://github.com/macieklamberski/feedsmith) ⭐ 640 | 🐛 46 | 🌐 TypeScript | 📅 2026-11-29
 * [Crawler-Buddy](https://github.com/rumca-js/crawler-buddy) ⭐ 258 | 🐛 97 | 🌐 HTML | 📅 2026-11-24: A server that parses RSS links, and provides output as standardized JSON. Provides feeds for input links
 * [SyndiKit](https://github.com/brightdigit/SyndiKit) ⭐ 71 | 🐛 6 | 🌐 Swift | 📅 2026-10-21: Swift Package for Decoding RSS Feeds <sup>[1426](https://t.me/s/aboutrss/1426)</sup> [![Open-Source Software][oss icon]](https://github.com/brightdigit/SyndiKit) ⭐ 71 | 🐛 6 | 🌐 Swift | 📅 2026-10-21
-* [RSS Gen](https://doc.rssgen.co/): A comprehensive Rust library for generating, parsing, serializing, and deserializing RSS feeds across various RSS versions <sup>[1483](https://t.me/s/aboutrss/1483)</sup> [![Open-Source Software][oss icon]](https://github.com/sebastienrousseau/rssgen) ⭐ 11 | 🐛 1 | 🌐 Rust | 📅 2026-11-23
+* [RSS Gen](https://doc.rssgen.co/): A comprehensive Rust library for generating, parsing, serializing, and deserializing RSS feeds across various RSS versions <sup>[1483](https://t.me/s/aboutrss/1483)</sup> [![Open-Source Software][oss icon]](https://github.com/sebastienrousseau/rssgen) ⭐ 11 | 🐛 2 | 🌐 Rust | 📅 2026-11-30
 
 ## ⛓ OPML management
 
@@ -1782,7 +1782,7 @@ So a new user can see something other than a wall of raw XML.  Note that XSLT is
 ### Entertainment
 
 * [KOTOMI RSS](https://moe4sale.in/) <sup>[18](https://t.me/s/aboutrss/18)</sup> : Anime RSS 索引站，将你的搜索结果订阅为 RSS 源 [![Open-Source Software][oss icon]](https://github.com/greensea/rssindexer) ⭐ 141 | 🐛 1 | 🌐 PHP | 📅 2024-07-23
-* [Comics RSS](https://www.comicsrss.com/) <sup>[566](https://t.me/s/aboutrss/566)</sup> [![Open-Source Software][oss icon]](https://github.com/ArtskydJ/comicsrss.com) ⭐ 95 | 🐛 4 | 🌐 HTML | 📅 2026-11-30
+* [Comics RSS](https://www.comicsrss.com/) <sup>[566](https://t.me/s/aboutrss/566)</sup> [![Open-Source Software][oss icon]](https://github.com/ArtskydJ/comicsrss.com) ⭐ 95 | 🐛 4 | 🌐 HTML | 📅 2026-12-01
 * [MusicButler](https://www.musicbutler.io/) <sup>[187](https://t.me/s/aboutrss/187)</sup> : lets you know when your favorite musicians and bands have released new music.
 * [HK TV series feed for RSS Player](http://allenlow.com/blog/2019/09/22/%E6%B8%AF%E5%89%A7rss-player%E5%90%8E%E5%A4%87rss%E9%93%BE%E6%8E%A5%E5%88%86%E4%BA%AB/) <sup>[270](https://t.me/s/aboutrss/270)</sup>
 * [7 RSS Feeds for the Movies Addict](https://www.makeuseof.com/tag/4-rss-feeds-for-the-movies-addict/) <sup>[338](https://t.me/s/aboutrss/338)</sup>
@@ -1800,12 +1800,12 @@ So a new user can see something other than a wall of raw XML.  Note that XSLT is
 
 ### Tech or IT
 
-* [Software Engineering Blogs](https://github.com/kilimchoi/engineering-blogs/) ⭐ 39,062 | 🐛 152 | 🌐 Ruby | 📅 2024-08-21 [![Open-Source Software][oss icon]](https://github.com/kilimchoi/engineering-blogs/) ⭐ 39,062 | 🐛 152 | 🌐 Ruby | 📅 2024-08-21
-* [favorite link](https://www.guanguans.cn/favorite-link/) <sup>[513](https://t.me/s/aboutrss/513)</sup> [![Open-Source Software][oss icon]](https://github.com/guanguans/favorite-link) ⭐ 3,363 | 🐛 1 | 🌐 PHP | 📅 2026-11-29
+* [Software Engineering Blogs](https://github.com/kilimchoi/engineering-blogs/) ⭐ 39,068 | 🐛 152 | 🌐 Ruby | 📅 2024-08-21 [![Open-Source Software][oss icon]](https://github.com/kilimchoi/engineering-blogs/) ⭐ 39,068 | 🐛 152 | 🌐 Ruby | 📅 2024-08-21
+* [favorite link](https://www.guanguans.cn/favorite-link/) <sup>[513](https://t.me/s/aboutrss/513)</sup> [![Open-Source Software][oss icon]](https://github.com/guanguans/favorite-link) ⭐ 3,364 | 🐛 1 | 🌐 PHP | 📅 2026-12-01
 * [Front-End RSS](https://front-end-rss.now.sh/) [![Open-Source Software][oss icon]](https://github.com/ChanceYu/front-end-rss) ⭐ 2,898 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-27
 * [CyberSecurityRSS](https://github.com/zer0yu/CyberSecurityRSS) ⭐ 1,992 | 🐛 1 | 🌐 Python | 📅 2026-09-07 <sup>[463](https://t.me/s/aboutrss/463)</sup>
-* [RSS-IT人](https://github.com/Gracker/Rss-IT) ⭐ 1,930 | 🐛 17 | 🌐 Python | 📅 2026-11-09 [![Open-Source Software][oss icon]](https://github.com/Gracker/Rss-IT) ⭐ 1,930 | 🐛 17 | 🌐 Python | 📅 2026-11-09
-* [Chinese Security RSS](https://github.com/zhengjim/Chinese-Security-RSS/blob/master/README.md) ⭐ 1,867 | 🐛 0 | 📅 2026-03-30 <sup>[462](https://t.me/s/aboutrss/462)</sup>
+* [RSS-IT人](https://github.com/Gracker/Rss-IT) ⭐ 1,930 | 🐛 19 | 🌐 Python | 📅 2026-11-09 [![Open-Source Software][oss icon]](https://github.com/Gracker/Rss-IT) ⭐ 1,930 | 🐛 19 | 🌐 Python | 📅 2026-11-09
+* [Chinese Security RSS](https://github.com/zhengjim/Chinese-Security-RSS/blob/master/README.md) ⭐ 1,868 | 🐛 0 | 📅 2026-03-30 <sup>[462](https://t.me/s/aboutrss/462)</sup>
 * [A collection of over 900 RSS feeds for web developers, updated monthly](https://github.com/simevidas/web-dev-feeds) ⭐ 380 | 🐛 2 | 📅 2024-03-22 <sup>[929](https://t.me/s/aboutrss/929)</sup> [![Open-Source Software][oss icon]](https://github.com/simevidas/web-dev-feeds) ⭐ 380 | 🐛 2 | 📅 2024-03-22
 * [Awesome ML/AI RSS feed](https://github.com/vishalshar/awesome_ML_AI_RSS_feed) ⭐ 302 | 🐛 5 | 📅 2021-12-12 <sup>[736](https://t.me/s/aboutrss/736)</sup> [![Open-Source Software][oss icon]](https://github.com/vishalshar/awesome_ML_AI_RSS_feed) ⭐ 302 | 🐛 5 | 📅 2021-12-12
 * [ReadRUST](https://ReadRust.net) <sup>[620](https://t.me/s/aboutrss/620)</sup> : supports JSON feed [![Open-Source Software][oss icon]](https://github.com/wezm/read-rust) ⚠️ Archived
@@ -1829,16 +1829,16 @@ So a new user can see something other than a wall of raw XML.  Note that XSLT is
 #### Crypto or Blockchain relevant
 
 * [ChainFeeds](https://www.chainfeeds.xyz/) <sup>[1210](https://t.me/s/aboutrss/1210)</sup> [![Open-Source Software][oss icon]](https://github.com/chainfeeds/RSSAggregatorforWeb3) ⭐ 2,142 | 🐛 5 | 🌐 Python | 📅 2022-11-22
-* [Kiwi News](https://news.kiwistand.com/): community-curated crypto and Ethereum links, also published as a [feed](https://news.kiwistand.com/feed.xml) [![Open-Source Software][oss icon]](https://github.com/attestate/kiwistand) ⭐ 71 | 🐛 38 | 🌐 JavaScript | 📅 2026-11-28
+* [Kiwi News](https://news.kiwistand.com/): community-curated crypto and Ethereum links, also published as a [feed](https://news.kiwistand.com/feed.xml) [![Open-Source Software][oss icon]](https://github.com/attestate/kiwistand) ⭐ 71 | 🐛 39 | 🌐 JavaScript | 📅 2026-12-01
 * [PrimitivesFeed](https://github.com/PrimitivesLane/PrimitivesFeed) ⭐ 37 | 🐛 1 | 📅 2023-06-24  [![Open-Source Software][oss icon]](https://github.com/PrimitivesLane/PrimitivesFeed) ⭐ 37 | 🐛 1 | 📅 2023-06-24
-* [RealMarketFeed](https://rss.realmarketapi.com/): a curated directory of trading news feeds (crypto, forex, stocks, macro), with an [OPML file](https://rss.realmarketapi.com/opml.xml) of every feed and a combined [feed](https://rss.realmarketapi.com/feed.xml) [![Open-Source Software][oss icon]](https://github.com/Phideround/RealMarketFeed) ⭐ 5 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-31
+* [RealMarketFeed](https://rss.realmarketapi.com/): a curated directory of trading news feeds (crypto, forex, stocks, macro), with an [OPML file](https://rss.realmarketapi.com/opml.xml) of every feed and a combined [feed](https://rss.realmarketapi.com/feed.xml) [![Open-Source Software][oss icon]](https://github.com/Phideround/RealMarketFeed) ⭐ 5 | 🐛 2 | 🌐 TypeScript | 📅 2026-10-31
 * [【925】位优质Mirror作者的Feed地址](https://twitter.com/zlexdl/status/1502629374889144323) <sup>[1210](https://t.me/s/aboutrss/1210)</sup> [![Open-Source Software][oss icon]](https://github.com/zlexdl/mirror)
 * [Bitcoin RSS Feeds](https://bc1984.com/bitcoin-rss-feeds/) <sup>[1143](https://t.me/s/aboutrss/1143)</sup>
 
 ### Multi-subject
 
-* [Awesome RSS Feeds](https://github.com/spians/awesome-rss-feeds) ⭐ 2,906 | 🐛 37 | 🌐 Shell | 📅 2026-10-05 <sup>[1073](https://t.me/s/aboutrss/1073)</sup> [![Open-Source Software][oss icon]](https://github.com/spians/awesome-rss-feeds) ⭐ 2,906 | 🐛 37 | 🌐 Shell | 📅 2026-10-05
-* [Awesome RSSHub Routes](https://github.com/JackyST0/awesome-rsshub-routes) ⭐ 963 | 🐛 1 | 🌐 HTML | 📅 2026-11-23 [![Open-Source Software][oss icon]](https://github.com/JackyST0/awesome-rsshub-routes) ⭐ 963 | 🐛 1 | 🌐 HTML | 📅 2026-11-23 ![Freeware][freeware icon]
+* [Awesome RSS Feeds](https://github.com/spians/awesome-rss-feeds) ⭐ 2,906 | 🐛 38 | 🌐 Shell | 📅 2026-10-05 <sup>[1073](https://t.me/s/aboutrss/1073)</sup> [![Open-Source Software][oss icon]](https://github.com/spians/awesome-rss-feeds) ⭐ 2,906 | 🐛 38 | 🌐 Shell | 📅 2026-10-05
+* [Awesome RSSHub Routes](https://github.com/JackyST0/awesome-rsshub-routes) ⭐ 964 | 🐛 2 | 🌐 HTML | 📅 2026-11-30 [![Open-Source Software][oss icon]](https://github.com/JackyST0/awesome-rsshub-routes) ⭐ 964 | 🐛 2 | 🌐 HTML | 📅 2026-11-30 ![Freeware][freeware icon]
 * [Feed Compass](https://vincode.io/feed-compass/) <sup>[500](https://t.me/s/aboutrss/500)</sup> [![Mac][Mac icon]](https://itunes.apple.com/us/app/feed-compass/id1458648487)[![Open-Source Software][oss icon]](https://github.com/vincode-io/FeedCompass) ⭐ 104 | 🐛 4 | 🌐 Swift | 📅 2023-03-09![Freeware][freeware icon]
 * [OPML of D介子](https://github.com/JoJo720/JoJo720/blob/master/assets/rss/D介子.opml) ⭐ 0 | 🐛 0 | 📅 2021-06-12 <sup>[801](https://t.me/s/aboutrss/801)</sup>
 * ~~[Feed43 Feeds List](https://github.com/AboutRSS/ALL-about-RSS/blob/master/Feed43-Feeds-List.md) <sup>[t1](https://twitter.com/aboutRSS/status/1237224150634082305)</sup> : a **subproject** of 「ALL about RSS」.~~
@@ -1864,10 +1864,10 @@ So a new user can see something other than a wall of raw XML.  Note that XSLT is
 
 ### Aggregators of Indieblogs
 
-* [中文独立博客列表](https://github.com/timqian/chinese-independent-blogs) ⭐ 24,619 | 🐛 12 | 🌐 JavaScript | 📅 2026-11-30 <sup>[301](https://t.me/s/aboutrss/301), [417](https://t.me/s/aboutrss/417)</sup>
-* [Awesome-blogCN-feeds](https://github.com/RSS-Renaissance/awesome-blogCN-feeds) ⭐ 586 | 🐛 8 | 🌐 Python | 📅 2025-02-23
-* [Blog of the .Day](https://blogofthe.day/) <sup>[1458](https://t.me/s/aboutrss/1458)</sup> [![Open-Source Software][oss icon]](https://github.com/artlung/blogofthe.day) ⭐ 30 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-30
-* [RSSBlog](https://rssblog.cn/) <sup>[1079](https://t.me/s/aboutrss/1079)</sup> [![Open-Source Software][oss icon]](https://github.com/caibingcheng/rssblog) ⭐ 24 | 🐛 2 | 🌐 Python | 📅 2026-08-25
+* [中文独立博客列表](https://github.com/timqian/chinese-independent-blogs) ⭐ 24,636 | 🐛 9 | 🌐 JavaScript | 📅 2026-12-01 <sup>[301](https://t.me/s/aboutrss/301), [417](https://t.me/s/aboutrss/417)</sup>
+* [Awesome-blogCN-feeds](https://github.com/RSS-Renaissance/awesome-blogCN-feeds) ⭐ 585 | 🐛 8 | 🌐 Python | 📅 2025-02-23
+* [Blog of the .Day](https://blogofthe.day/) <sup>[1458](https://t.me/s/aboutrss/1458)</sup> [![Open-Source Software][oss icon]](https://github.com/artlung/blogofthe.day) ⭐ 30 | 🐛 7 | 🌐 JavaScript | 📅 2026-12-01
+* [RSSBlog](https://rssblog.cn/) <sup>[1079](https://t.me/s/aboutrss/1079)</sup> [![Open-Source Software][oss icon]](https://github.com/caibingcheng/rssblog) ⚠️ Archived
 * [中文博客RSS订阅](https://t.me/s/chinarss) <sup>[299](https://t.me/s/aboutrss/299)</sup>
 * [BlogHub](https://bloghub.fun/) <sup>[417](https://t.me/s/aboutrss/417)</sup>
 * [seekbetter.me 寻我](https://seekbetter.me/) <sup>[417](https://t.me/s/aboutrss/417)</sup>
@@ -1888,8 +1888,8 @@ So a new user can see something other than a wall of raw XML.  Note that XSLT is
 
 ## 🔨 Blog Generator that Support RSS
 
-* [microfeed](https://www.microfeed.org/) <sup>[1304](https://t.me/s/aboutrss/1304)</sup> [![Open-Source Software][oss icon]](https://github.com/microfeed/microfeed) ⭐ 4,144 | 🐛 45 | 🌐 TypeScript | 📅 2026-11-24![Freeware][freeware icon]
-* [Nobelium](https://github.com/craigary/nobelium) ⭐ 3,145 | 🐛 5 | 🌐 JavaScript | 📅 2025-06-07 <sup>[999](https://t.me/s/aboutrss/999)</sup>
+* [microfeed](https://www.microfeed.org/) <sup>[1304](https://t.me/s/aboutrss/1304)</sup> [![Open-Source Software][oss icon]](https://github.com/microfeed/microfeed) ⭐ 4,144 | 🐛 45 | 🌐 TypeScript | 📅 2026-11-30![Freeware][freeware icon]
+* [Nobelium](https://github.com/craigary/nobelium) ⭐ 3,146 | 🐛 5 | 🌐 JavaScript | 📅 2025-06-07 <sup>[999](https://t.me/s/aboutrss/999)</sup>
 * [Peach Blog](https://github.com/LeetaoGoooo/peach-blog) ⭐ 57 | 🐛 8 | 🌐 Python | 📅 2023-03-14 <sup>[999](https://t.me/s/aboutrss/999)</sup>
 * [Ghost](https://ghost.org/) <sup>[999](https://t.me/s/aboutrss/999)</sup>
 * [pu-blog](https://py-blog.zcmimi.top/) <sup>[999](https://t.me/s/aboutrss/999)</sup>
@@ -1915,8 +1915,8 @@ So a new user can see something other than a wall of raw XML.  Note that XSLT is
 
 ## ⏬ Utilize RSS to automate downloading / Broadcatching
 
-* [Sonarr](https://sonarr.tv/) [![Open-Source Software][oss icon]](https://github.com/Sonarr/Sonarr) ⭐ 17,897 | 🐛 109 | 🌐 C# | 📅 2026-11-30
-* [Radarr](https://radarr.video/) [![Open-Source Software][oss icon]](https://github.com/Radarr/Radarr) ⭐ 14,913 | 🐛 833 | 🌐 C# | 📅 2026-11-29
+* [Sonarr](https://sonarr.tv/) [![Open-Source Software][oss icon]](https://github.com/Sonarr/Sonarr) ⭐ 17,910 | 🐛 109 | 🌐 C# | 📅 2026-11-30
+* [Radarr](https://radarr.video/) [![Open-Source Software][oss icon]](https://github.com/Radarr/Radarr) ⭐ 14,924 | 🐛 827 | 🌐 C# | 📅 2026-11-30
 * [AniVu](https://github.com/SkyD666/AniVu) ⭐ 1,280 | 🐛 19 | 🌐 Kotlin | 📅 2026-11-28 <sup>[1484](https://t.me/s/aboutrss/1484)</sup> [![Open-Source Software][oss icon]](https://github.com/SkyD666/AniVu) ⭐ 1,280 | 🐛 19 | 🌐 Kotlin | 📅 2026-11-28[![Android][Android icon]](https://f-droid.org/packages/com.skyd.anivu)![Freeware][freeware icon]
 * [waifu!d for aria2](https://github.com/pcmid/waifud) ⭐ 51 | 🐛 3 | 🌐 Go | 📅 2025-12-05 <sup>[276](https://t.me/s/aboutrss/276)</sup> : a downloader bot [![Open-Source Software][oss icon]](https://github.com/ttttmr/UserJS) ⭐ 33 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-27
 * [RSS & you-get](https://left.pink/archives/2712) <sup>[494](https://t.me/s/aboutrss/494)</sup> : 自动下载B站收藏视频至VPS
@@ -2085,9 +2085,9 @@ So a new user can see something other than a wall of raw XML.  Note that XSLT is
 
 ## Podcast apps that will work with your custom RSS link
 
-* [AntennaPod](https://antennapod.org/) <sup>[473](https://t.me/s/aboutrss/473)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=de.danoeh.antennapod)[![Open-Source Software][oss icon]](https://github.com/antennapod/AntennaPod) ⭐ 8,385 | 🐛 395 | 🌐 Java | 📅 2026-11-29![Freeware][freeware icon]
-* [RSSANT 蚁阅](https://rss.anyant.com/) <sup>[326](https://t.me/s/aboutrss/326), [328](https://t.me/s/aboutrss/328), [498](https://t.me/s/aboutrss/498), [501](https://t.me/s/aboutrss/501), [849](https://t.me/s/aboutrss/849)</sup> ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/anyant/rssant) ⭐ 1,655 | 🐛 15 | 🌐 Python | 📅 2026-11-29![Freeware][freeware icon]
-* [FeedMe](https://github.com/seazon/FeedMe/blob/master/README.md) ⭐ 356 | 🐛 61 | 📅 2026-11-28 <sup>[135](https://t.me/s/aboutrss/135), [136](https://t.me/s/aboutrss/136), [161](https://t.me/s/aboutrss/161), [331](https://t.me/s/aboutrss/331), [342](https://t.me/s/aboutrss/342)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=com.seazon.feedme)
+* [AntennaPod](https://antennapod.org/) <sup>[473](https://t.me/s/aboutrss/473)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=de.danoeh.antennapod)[![Open-Source Software][oss icon]](https://github.com/antennapod/AntennaPod) ⭐ 8,393 | 🐛 396 | 🌐 Java | 📅 2026-11-29![Freeware][freeware icon]
+* [RSSANT 蚁阅](https://rss.anyant.com/) <sup>[326](https://t.me/s/aboutrss/326), [328](https://t.me/s/aboutrss/328), [498](https://t.me/s/aboutrss/498), [501](https://t.me/s/aboutrss/501), [849](https://t.me/s/aboutrss/849)</sup> ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/anyant/rssant) ⭐ 1,655 | 🐛 16 | 🌐 Python | 📅 2026-12-01![Freeware][freeware icon]
+* [FeedMe](https://github.com/seazon/FeedMe/blob/master/README.md) ⭐ 357 | 🐛 63 | 📅 2026-11-28 <sup>[135](https://t.me/s/aboutrss/135), [136](https://t.me/s/aboutrss/136), [161](https://t.me/s/aboutrss/161), [331](https://t.me/s/aboutrss/331), [342](https://t.me/s/aboutrss/342)</sup> [![Android][Android icon]](https://play.google.com/store/apps/details?id=com.seazon.feedme)
 * [Podstation](https://podstation.github.io/) <sup>[899](https://t.me/s/aboutrss/899)</sup> [![Chrome][Chrome icon]](https://chrome.google.com/webstore/detail/podstation-podcast-player/bpcagekijmfcocgjlnnhpdogbplajjfn)[![Open-Source Software][oss icon]](https://github.com/podStation/podStation) ⭐ 160 | 🐛 168 | 🌐 JavaScript | 📅 2024-05-31![Freeware][freeware icon]
 * [Cosmicast](https://twitter.com/cosmicastapp) <sup>[564](https://t.me/s/aboutrss/564)</sup> [![iOS][iPhone icon]](https://apps.apple.com/gb/app/cosmicast/id1435195637)[![Open-Source Software][oss icon]](https://github.com/Tigorn/Cosmicast) ⭐ 8 | 🐛 0 | 🌐 Swift | 📅 2018-11-22
 * [irreader](http://irreader.fatecore.com/) <sup>[173](https://t.me/s/aboutrss/173)</sup> ![Windows][Windows icon]![Mac][Mac icon]![Freeware][freeware icon]
@@ -2162,7 +2162,7 @@ So a new user can see something other than a wall of raw XML.  Note that XSLT is
 
 ## Turn YouTube into Podcast
 
-* [Podsync](https://github.com/mxpv/podsync) ⭐ 1,990 | 🐛 41 | 🌐 Go | 📅 2026-11-30 <sup>[686](https://t.me/s/aboutrss/686), [847](https://t.me/s/aboutrss/847)</sup> [![Open-Source Software][oss icon]](https://github.com/mxpv/podsync) ⭐ 1,990 | 🐛 41 | 🌐 Go | 📅 2026-11-30
+* [Podsync](https://github.com/mxpv/podsync) ⭐ 1,990 | 🐛 40 | 🌐 Go | 📅 2026-11-30 <sup>[686](https://t.me/s/aboutrss/686), [847](https://t.me/s/aboutrss/847)</sup> [![Open-Source Software][oss icon]](https://github.com/mxpv/podsync) ⭐ 1,990 | 🐛 40 | 🌐 Go | 📅 2026-11-30
 * [PigeonPod](https://pigeonpod.cloud/) : Convert YouTube channels and playlists into podcast feeds ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/aizhimou/pigeon-pod) ⭐ 1,217 | 🐛 14 | 🌐 Java | 📅 2026-10-09![Freeware][freeware icon]
 * [YouCast](https://github.com/i3arnon/YouCast) ⭐ 266 | 🐛 31 | 🌐 C# | 📅 2024-03-15 <sup>[684](https://t.me/s/aboutrss/684)</sup> [![Open-Source Software][oss icon]](https://github.com/i3arnon/YouCast) ⭐ 266 | 🐛 31 | 🌐 C# | 📅 2024-03-15![Freeware][freeware icon]
 * [RSSYes](https://rssyes.com/youtube-to-podcast) : Convert YouTube channels into podcast RSS feeds ![Freeware][freeware icon]
@@ -2262,8 +2262,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full criteria.
 
 ## 💖 Acknowledgement
 
-* [Feed Readers @ Awesome-Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted#feed-readers) ⭐ 341,740 | 🐛 0 | 📅 2026-11-28
-* [BroadcastChannel](https://github.com/ccbikai/BroadcastChannel) ⭐ 2,089 | 🐛 24 | 🌐 CSS | 📅 2026-11-13: Turn your Telegram Channel to a MicroBlog
+* [Feed Readers @ Awesome-Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted#feed-readers) ⭐ 342,139 | 🐛 0 | 📅 2026-11-28
+* [BroadcastChannel](https://github.com/ccbikai/BroadcastChannel) ⭐ 2,088 | 🐛 24 | 🌐 CSS | 📅 2026-11-13: Turn your Telegram Channel to a MicroBlog
 * [![Twitter Follow](https://img.shields.io/twitter/follow/davewiner?label=%40davewiner\&style=social)](https://twitter.com/davewiner), [![Twitter Follow](https://img.shields.io/twitter/follow/RSSCircus?label=%40RSSCircus\&style=social)](https://twitter.com/rsscircus), [![Twitter Follow](https://img.shields.io/twitter/follow/crid?label=%40crid\&style=social)](https://twitter.com/crid), [![Twitter Follow](https://img.shields.io/twitter/follow/liangwenhao3?label=%40liangwenhao3\&style=social)](https://twitter.com/liangwenhao3) and others who are also focusing on RSS ecosystem.
 * [The Top 125 RSS Open Source Projects](https://awesomeopensource.com/projects/rss)
 * [~~OpenSourceWeekly~~](https://fatalentropy.com/open-source-weekly/)
@@ -2350,4 +2350,4 @@ This work is licensed under a [Creative Commons Attribution 4.0 International Li
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
